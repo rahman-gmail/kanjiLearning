@@ -1,0 +1,417 @@
+/* KanjiLevelSelector.module.css */
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: linear-gradient(145deg, #f9f5ef 0%, #efe6db 100%);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.appCard {
+  max-width: 1300px;
+  width: 100%;
+  background: rgba(255, 255, 245, 0.75);
+  backdrop-filter: blur(2px);
+  border-radius: 4rem;
+  box-shadow: 0 25px 45px -12px rgba(0, 0, 0, 0.25), inset 0 1px 0 rgba(255, 255, 240, 0.8);
+  padding: 2rem 2rem 3rem;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.2s ease;
+}
+
+/* Header Styles */
+.header {
+  text-align: center;
+  margin-bottom: 3rem;
+  position: relative;
+  z-index: 2;
+}
+
+.title {
+  font-size: 3.2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  background: linear-gradient(135deg, #2c2c2c, #4a3b2c);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.05);
+  margin-bottom: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.titleAccent {
+  font-size: 1rem;
+  font-weight: 400;
+  background: none;
+  color: #b87c4f;
+  letter-spacing: 2px;
+}
+
+.japaneseAccent {
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: #b87c4f;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  background: #f0e7dc;
+  display: inline-block;
+  padding: 0.2rem 1rem;
+  border-radius: 40px;
+  backdrop-filter: blur(4px);
+  font-family: 'Courier New', monospace;
+  margin-top: 0.5rem;
+}
+
+.subtitle {
+  color: #5f4c3b;
+  font-weight: 400;
+  margin-top: 0.75rem;
+  font-size: 1rem;
+  opacity: 0.8;
+}
+
+/* Level Grid */
+.levelGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.8rem;
+  justify-items: center;
+  align-items: stretch;
+  margin-top: 1rem;
+  position: relative;
+  z-index: 2;
+}
+
+/* Level Card Styles */
+.levelCard {
+  background: #fffef7;
+  border-radius: 2rem;
+  width: 100%;
+  max-width: 280px;
+  padding: 1.8rem 1rem 2rem;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.25s cubic-bezier(0.2, 0.9, 0.4, 1.1), box-shadow 0.3s ease;
+  box-shadow: 0 12px 24px -12px rgba(0, 0, 0, 0.15), 0 1px 2px rgba(0, 0, 0, 0.02);
+  border: 1px solid rgba(235, 205, 167, 0.4);
+  position: relative;
+  backdrop-filter: blur(2px);
+  animation: fadeSlideUp 0.4s cubic-bezier(0.2, 0.9, 0.4, 1.1) forwards;
+  opacity: 0;
+}
+
+/* Staggered animations */
+.levelCard:nth-child(1) { animation-delay: 0.05s; }
+.levelCard:nth-child(2) { animation-delay: 0.1s; }
+.levelCard:nth-child(3) { animation-delay: 0.15s; }
+.levelCard:nth-child(4) { animation-delay: 0.2s; }
+.levelCard:nth-child(5) { animation-delay: 0.25s; }
+
+@keyframes fadeSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.levelCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 24px 36px -14px rgba(0, 0, 0, 0.25);
+  border-color: #e2c7a3;
+  background: #ffffff;
+}
+
+.levelCard.selected {
+  background: linear-gradient(135deg, #fff9ef, #fff5e8);
+  border: 2px solid #d99e4c;
+  box-shadow: 0 20px 35px -12px rgba(217, 158, 76, 0.3);
+}
+
+.levelCard:active {
+  transform: scale(0.97);
+  transition: 0.05s;
+}
+
+.levelCard:focus-visible {
+  outline: 3px solid #d99e4c;
+  outline-offset: 4px;
+  border-radius: 2rem;
+}
+
+.cardGlow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 100%;
+  border-radius: 2rem;
+  background: radial-gradient(circle at 50% 0%, rgba(217, 158, 76, 0.1), transparent 70%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.levelCard:hover .cardGlow {
+  opacity: 1;
+}
+
+.levelBadge {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #9b6a3c;
+  letter-spacing: 2px;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+}
+
+.levelNumber {
+  font-size: 4rem;
+  font-weight: 800;
+  background: linear-gradient(145deg, #c97e3a, #a55d2a);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  line-height: 1;
+  margin: 0.25rem 0;
+  text-shadow: none;
+  transition: transform 0.2s ease;
+}
+
+.levelNumberHover {
+  transform: scale(1.05);
+}
+
+.levelTitle {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #5d3a22;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-top: 0.6rem;
+  margin-bottom: 0.75rem;
+}
+
+.kanjiCount {
+  font-size: 0.85rem;
+  font-weight: 500;
+  background: #f3ede5;
+  display: inline-block;
+  padding: 0.3rem 0.8rem;
+  border-radius: 40px;
+  color: #9b6a3c;
+  margin-top: 0.5rem;
+  backdrop-filter: blur(2px);
+}
+
+.countNumber {
+  font-weight: 700;
+}
+
+.cardDecoration {
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 1.3rem;
+  transition: all 0.2s ease;
+}
+
+.decorationIcon {
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+
+.levelCard:hover .decorationIcon {
+  transform: rotate(5deg) scale(1.1);
+}
+
+.decorationArrow {
+  font-size: 1rem;
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.cardDescription {
+  font-size: 0.75rem;
+  color: #b48b5a;
+  margin-top: 0.75rem;
+  line-height: 1.3;
+  opacity: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.levelCard:hover .cardDescription {
+  opacity: 0.8;
+  max-height: 60px;
+  margin-top: 0.75rem;
+}
+
+/* Feedback Panel */
+.feedbackPanel {
+  margin-top: 3rem;
+  text-align: center;
+  background: #fef8ef;
+  border-radius: 3rem;
+  padding: 1rem 1.5rem;
+  max-width: 550px;
+  margin-left: auto;
+  margin-right: auto;
+  border: 1px solid #eedbc8;
+  box-shadow: 0 6px 12px -8px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s;
+  position: relative;
+  z-index: 2;
+}
+
+.feedbackContent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 0.5rem;
+}
+
+.feedbackIcon {
+  font-size: 1.4rem;
+}
+
+.feedbackText {
+  font-weight: 500;
+  color: #5d3f28;
+  font-size: 0.95rem;
+}
+
+.resetButton {
+  background: transparent;
+  border: none;
+  color: #b48b5a;
+  font-size: 0.8rem;
+  cursor: pointer;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin-top: 0.25rem;
+}
+
+.resetButton:hover {
+  background: #f0e7dc;
+  color: #8b5a2e;
+}
+
+.resetIcon {
+  font-size: 0.9rem;
+}
+
+.footerHint {
+  font-size: 0.7rem;
+  color: #c4a57b;
+  margin-top: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+}
+
+.hintDot {
+  font-size: 0.5rem;
+}
+
+/* Background Decorations */
+.bgDecoration1,
+.bgDecoration2 {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(217, 158, 76, 0.08), transparent);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.bgDecoration1 {
+  width: 300px;
+  height: 300px;
+  top: -100px;
+  right: -100px;
+}
+
+.bgDecoration2 {
+  width: 250px;
+  height: 250px;
+  bottom: -80px;
+  left: -80px;
+  background: radial-gradient(circle, rgba(155, 106, 60, 0.06), transparent);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    padding: 1rem;
+  }
+  
+  .appCard {
+    padding: 1.5rem;
+  }
+  
+  .title {
+    font-size: 2.2rem;
+  }
+  
+  .levelGrid {
+    gap: 1.2rem;
+  }
+  
+  .levelCard {
+    max-width: 220px;
+    padding: 1.2rem 0.8rem;
+  }
+  
+  .levelNumber {
+    font-size: 3rem;
+  }
+  
+  .cardDescription {
+    font-size: 0.7rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .levelCard {
+    max-width: 100%;
+  }
+  
+  .feedbackPanel {
+    margin-top: 2rem;
+    padding: 0.8rem 1rem;
+  }
+  
+  .feedbackText {
+    font-size: 0.85rem;
+  }
+}
