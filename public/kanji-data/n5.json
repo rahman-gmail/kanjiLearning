@@ -1,0 +1,8503 @@
+[
+  {
+    "Index": 1,
+    "Kanji": "一",
+    "KanjiImage": "04e00_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "いち",
+      "いつ",
+      "ひとつ",
+      "ひと"
+    ],
+    "Meaning": [
+      "one",
+      "one radical (no.1)"
+    ],
+    "WordList": [
+      {
+        "Words": "一人一人",
+        "WordsReading": [
+          "ひとりひとり"
+        ],
+        "WordsMeaning": [
+          "one by one",
+          "one after another"
+        ]
+      },
+      {
+        "Words": "一代",
+        "WordsReading": [
+          "いちだい"
+        ],
+        "WordsMeaning": [
+          "generation",
+          "lifetime",
+          "age"
+        ]
+      },
+      {
+        "Words": "一休み",
+        "WordsReading": [
+          "ひとやすみ"
+        ],
+        "WordsMeaning": [
+          "short rest",
+          "breather",
+          "break"
+        ]
+      },
+      {
+        "Words": "一件",
+        "WordsReading": [
+          "いっけん"
+        ],
+        "WordsMeaning": [
+          "mater",
+          "item",
+          "case"
+        ]
+      },
+      {
+        "Words": "一度",
+        "WordsReading": [
+          "いちど"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "一座",
+        "WordsReading": [
+          "いちざ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "第一",
+        "WordsReading": [
+          "だいいち"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "一般",
+        "WordsReading": [
+          "いっぱん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "同一",
+        "WordsReading": [
+          "どういつ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "統一",
+        "WordsReading": [
+          "とういつ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "一息",
+        "WordsReading": [
+          "ひといき"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "一筋",
+        "WordsReading": [
+          "ひとすじ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "一月目",
+        "WordsReading": [
+          "いちがつめ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "一つ",
+        "WordsReading": [
+          "ひとつ"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 2,
+    "Kanji": "七",
+    "KanjiImage": "04e03_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "なな",
+      "ななつ",
+      "しち",
+      "なの"
+    ],
+    "Meaning": [
+      "seven"
+    ],
+    "WordList": [
+      {
+        "Words": "七人",
+        "WordsReading": [
+          "しちにん"
+        ],
+        "WordsMeaning": [
+          "7 people"
+        ]
+      },
+      {
+        "Words": "七日",
+        "WordsReading": [
+          "なのか"
+        ],
+        "WordsMeaning": [
+          "7 days",
+          "7th of the month"
+        ]
+      },
+      {
+        "Words": "七五三",
+        "WordsReading": [
+          "しちごさん"
+        ],
+        "WordsMeaning": [
+          "festival day for 3  5 and 7 years old"
+        ]
+      },
+      {
+        "Words": "七福神",
+        "WordsReading": [
+          "しちふくじん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "七月目",
+        "WordsReading": [
+          "しちがつめ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "七つ",
+        "WordsReading": [
+          "ななつ"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 3,
+    "Kanji": "九",
+    "KanjiImage": "04e5d_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "きゅう",
+      "く",
+      "ここのつ",
+      "ここの"
+    ],
+    "Meaning": [
+      "nine"
+    ],
+    "WordList": [
+      {
+        "Words": "九人",
+        "WordsReading": [
+          "きゅうにん"
+        ],
+        "WordsMeaning": [
+          "9 people"
+        ]
+      },
+      {
+        "Words": "九日",
+        "WordsReading": [
+          "ここのか"
+        ],
+        "WordsMeaning": [
+          "9 days",
+          "9th of the month"
+        ]
+      },
+      {
+        "Words": "九九",
+        "WordsReading": [
+          "くく"
+        ],
+        "WordsMeaning": [
+          "multiplication table"
+        ]
+      },
+      {
+        "Words": "九百",
+        "WordsReading": [
+          "きゅうひゃく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "三拝九拝",
+        "WordsReading": [
+          "さんぱいきゅうはい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "九分九厘",
+        "WordsReading": [
+          "くぶくりん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "九月",
+        "WordsReading": [
+          "くがつ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "九重",
+        "WordsReading": [
+          "ここのえ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "九つ",
+        "WordsReading": [
+          "ここのつ"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 4,
+    "Kanji": "二",
+    "KanjiImage": "04e8c_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "に",
+      "ふたつ",
+      "ふた"
+    ],
+    "Meaning": [
+      "two",
+      "wo",
+      "two radical (no. 7)"
+    ],
+    "WordList": [
+      {
+        "Words": "二人",
+        "WordsReading": [
+          "ふたり"
+        ],
+        "WordsMeaning": [
+          "2 people"
+        ]
+      },
+      {
+        "Words": "一人二人",
+        "WordsReading": [
+          "ひとりふたり"
+        ],
+        "WordsMeaning": [
+          "1 or 2 people"
+        ]
+      },
+      {
+        "Words": "二番目",
+        "WordsReading": [
+          "にばんめ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "二分",
+        "WordsReading": [
+          "にふん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "十二月",
+        "WordsReading": [
+          "じゅうにがつ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "二重まぶた",
+        "WordsReading": [
+          "にじゅうまぶた"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "二つ　双",
+        "WordsReading": [
+          "ふたつ　そう"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 5,
+    "Kanji": "人",
+    "KanjiImage": "04eba_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "じん",
+      "にん",
+      "ひと"
+    ],
+    "Meaning": [
+      "human being",
+      "man",
+      "person"
+    ],
+    "WordList": [
+      {
+        "Words": "人々",
+        "WordsReading": [
+          "ひとびと"
+        ],
+        "WordsMeaning": [
+          "people"
+        ]
+      },
+      {
+        "Words": "人為",
+        "WordsReading": [
+          "じんい"
+        ],
+        "WordsMeaning": [
+          "human work",
+          "human agency",
+          "art",
+          "artificiality"
+        ]
+      },
+      {
+        "Words": "人気",
+        "WordsReading": [
+          "にんき"
+        ],
+        "WordsMeaning": [
+          "popularity",
+          "public favor"
+        ]
+      },
+      {
+        "Words": "同人",
+        "WordsReading": [
+          "どうじん"
+        ],
+        "WordsMeaning": [
+          "same person",
+          "said person"
+        ]
+      },
+      {
+        "Words": "人道",
+        "WordsReading": [
+          "じんどう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "人員",
+        "WordsReading": [
+          "じんいん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "成人",
+        "WordsReading": [
+          "せいじん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "人間",
+        "WordsReading": [
+          "にんげん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "人情",
+        "WordsReading": [
+          "にんじょう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "人形",
+        "WordsReading": [
+          "にんぎょう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "人",
+        "WordsReading": [
+          "ひと"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "人手",
+        "WordsReading": [
+          "ひとで"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "旅人",
+        "WordsReading": [
+          "たびびと"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 6,
+    "Kanji": "入",
+    "KanjiImage": "05165_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "にゅう",
+      "はいる",
+      "いる",
+      "いれる"
+    ],
+    "Meaning": [
+      "enter",
+      "go in",
+      "get in",
+      "come in",
+      "put in",
+      "let in",
+      "insert"
+    ],
+    "WordList": [
+      {
+        "Words": "入国",
+        "WordsReading": [
+          "にゅうこく"
+        ],
+        "WordsMeaning": [
+          "enter into a country"
+        ]
+      },
+      {
+        "Words": "金入れ",
+        "WordsReading": [
+          "かねいれ"
+        ],
+        "WordsMeaning": [
+          "cashbox",
+          "purse",
+          "wallet"
+        ]
+      },
+      {
+        "Words": "日の入り",
+        "WordsReading": [
+          "ひのいり"
+        ],
+        "WordsMeaning": [
+          "sunset"
+        ]
+      },
+      {
+        "Words": "入り日",
+        "WordsReading": [
+          "いりひ"
+        ],
+        "WordsMeaning": [
+          "setting sun"
+        ]
+      },
+      {
+        "Words": "入学",
+        "WordsReading": [
+          "にゅうがく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "侵入",
+        "WordsReading": [
+          "しんにゅう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "収入",
+        "WordsReading": [
+          "しゅうにゅう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "寝入る",
+        "WordsReading": [
+          "ねいる"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "大入り",
+        "WordsReading": [
+          "おおいり"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "気に入る",
+        "WordsReading": [
+          "きにいる"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "入れる",
+        "WordsReading": [
+          "いれる"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "入れ物",
+        "WordsReading": [
+          "いれもの"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "入る",
+        "WordsReading": [
+          "はいる"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 7,
+    "Kanji": "八",
+    "KanjiImage": "0516b_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "はち",
+      "やっつ",
+      "やつ",
+      "や",
+      "よう"
+    ],
+    "Meaning": [
+      "eight"
+    ],
+    "WordList": [
+      {
+        "Words": "八人",
+        "WordsReading": [
+          "はちにん"
+        ],
+        "WordsMeaning": [
+          "8 people"
+        ]
+      },
+      {
+        "Words": "八日",
+        "WordsReading": [
+          "ようか"
+        ],
+        "WordsMeaning": [
+          "8 days",
+          "8th of the month"
+        ]
+      },
+      {
+        "Words": "お八つ",
+        "WordsReading": [
+          "おやつ"
+        ],
+        "WordsMeaning": [
+          "afternoon snack"
+        ]
+      },
+      {
+        "Words": "八月",
+        "WordsReading": [
+          "はちがつ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "八方",
+        "WordsReading": [
+          "はっぽう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "八重桜",
+        "WordsReading": [
+          "やえざくら"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "八つ当たり",
+        "WordsReading": [
+          "やつあたり"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "八つ",
+        "WordsReading": [
+          "やつ"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 8,
+    "Kanji": "十",
+    "KanjiImage": "05341_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "じゅう",
+      "とお",
+      "と",
+      "じ",
+      "じっ"
+    ],
+    "Meaning": [
+      "ten"
+    ],
+    "WordList": [
+      {
+        "Words": "十人",
+        "WordsReading": [
+          "じゅうにん"
+        ],
+        "WordsMeaning": [
+          "10 people"
+        ]
+      },
+      {
+        "Words": "十日",
+        "WordsReading": [
+          "とおか"
+        ],
+        "WordsMeaning": [
+          "10 days",
+          "10th of the month"
+        ]
+      },
+      {
+        "Words": "二十日",
+        "WordsReading": [
+          "はつか"
+        ],
+        "WordsMeaning": [
+          "20 days",
+          "20th of the month"
+        ]
+      },
+      {
+        "Words": "十字架",
+        "WordsReading": [
+          "じゅうじか"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "十文字",
+        "WordsReading": [
+          "じゅうもんじ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "十回",
+        "WordsReading": [
+          "じゅっかい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "十",
+        "WordsReading": [
+          "じゅっ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "十色",
+        "WordsReading": [
+          "じゅっしょく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "十重",
+        "WordsReading": [
+          "じゅうじゅう"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 9,
+    "Kanji": "万",
+    "KanjiImage": "04e07_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "まん",
+      "ばん"
+    ],
+    "Meaning": [
+      "ten thousand",
+      "many",
+      "all",
+      "10000"
+    ],
+    "WordList": [
+      {
+        "Words": "一万円",
+        "WordsReading": [
+          "いちまんえん"
+        ],
+        "WordsMeaning": [
+          "10000 yen"
+        ]
+      },
+      {
+        "Words": "百万",
+        "WordsReading": [
+          "ひゃくまん"
+        ],
+        "WordsMeaning": [
+          "1 million"
+        ]
+      },
+      {
+        "Words": "万一",
+        "WordsReading": [
+          "まんいち"
+        ],
+        "WordsMeaning": [
+          "by any chance",
+          "should happen to"
+        ]
+      },
+      {
+        "Words": "万年筆",
+        "WordsReading": [
+          "まんねんひつ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "巨万",
+        "WordsReading": [
+          "きょまん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "万国",
+        "WordsReading": [
+          "ばんこく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "万端",
+        "WordsReading": [
+          "ばんたん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "万全",
+        "WordsReading": [
+          "ばんぜん"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 10,
+    "Kanji": "三",
+    "KanjiImage": "04e09_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "さん",
+      "みっつ",
+      "み",
+      "みつ"
+    ],
+    "Meaning": [
+      "three"
+    ],
+    "WordList": [
+      {
+        "Words": "三日",
+        "WordsReading": [
+          "みっか"
+        ],
+        "WordsMeaning": [
+          "3 days",
+          "3rd of the month"
+        ]
+      },
+      {
+        "Words": "三人",
+        "WordsReading": [
+          "さんにん"
+        ],
+        "WordsMeaning": [
+          "3 people"
+        ]
+      },
+      {
+        "Words": "三角",
+        "WordsReading": [
+          "さんかく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "三流",
+        "WordsReading": [
+          "さんりゅう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "再三",
+        "WordsReading": [
+          "さいさん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "三日月",
+        "WordsReading": [
+          "みかづき"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "三日みっか",
+        "WordsReading": [
+          "みっかみっか"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "三つ指",
+        "WordsReading": [
+          "みつゆび"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "三つ",
+        "WordsReading": [
+          "みっつ"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 11,
+    "Kanji": "上",
+    "KanjiImage": "04e0a_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "じょう",
+      "しょう",
+      "うえ",
+      "かみ",
+      "うわ",
+      "あげる",
+      "あがる",
+      "のぼる",
+      "のぼせる",
+      "のぼす"
+    ],
+    "Meaning": [
+      "upper",
+      "raise",
+      "rise",
+      "bring up",
+      "above",
+      "up"
+    ],
+    "WordList": [
+      {
+        "Words": "水上",
+        "WordsReading": [
+          "すいじょう"
+        ],
+        "WordsMeaning": [
+          "on the water"
+        ]
+      },
+      {
+        "Words": "上下",
+        "WordsReading": [
+          "じょうげ"
+        ],
+        "WordsMeaning": [
+          "high and low",
+          "rise and fall"
+        ]
+      },
+      {
+        "Words": "上り下り",
+        "WordsReading": [
+          "のぼりくだり"
+        ],
+        "WordsMeaning": [
+          "ascent and descent",
+          "ups and downs"
+        ]
+      },
+      {
+        "Words": "上っ面",
+        "WordsReading": [
+          "うわっつら"
+        ],
+        "WordsMeaning": [
+          "surface",
+          "appearance"
+        ]
+      },
+      {
+        "Words": "上京",
+        "WordsReading": [
+          "じょうきょう"
+        ],
+        "WordsMeaning": [
+          "going to  Tokyo"
+        ]
+      },
+      {
+        "Words": "上体",
+        "WordsReading": [
+          "じょうたい"
+        ],
+        "WordsMeaning": [
+          "upper body"
+        ]
+      },
+      {
+        "Words": "上旬",
+        "WordsReading": [
+          "じょうじゅん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "上昇",
+        "WordsReading": [
+          "じょうしょう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "地上",
+        "WordsReading": [
+          "ちじょう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "上人",
+        "WordsReading": [
+          "しょうにん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "身上を潰す",
+        "WordsReading": [
+          "しんじょうをつぶす"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "上",
+        "WordsReading": [
+          "うえ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "身の上",
+        "WordsReading": [
+          "みのうえ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "上着",
+        "WordsReading": [
+          "うわぎ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "上積み",
+        "WordsReading": [
+          "うわづみ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "川上",
+        "WordsReading": [
+          "かわかみ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "上げる",
+        "WordsReading": [
+          "あげる"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "売り上げ",
+        "WordsReading": [
+          "うりあげ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "上がる",
+        "WordsReading": [
+          "あがる"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "上がり",
+        "WordsReading": [
+          "あがり"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "上る",
+        "WordsReading": [
+          "のぼる"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "上り",
+        "WordsReading": [
+          "のぼり"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "上せる",
+        "WordsReading": [
+          "のぼせる"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "上す",
+        "WordsReading": [
+          "のぼす"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 12,
+    "Kanji": "下",
+    "KanjiImage": "04e0b_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "した",
+      "か",
+      "げ",
+      "もと",
+      "しも",
+      "さげる",
+      "おろす",
+      "くだす",
+      "さがる",
+      "おりる",
+      "くだる",
+      "くださる"
+    ],
+    "Meaning": [
+      "lower",
+      "base",
+      "lower part",
+      "hand down",
+      "hang down",
+      "fall",
+      "get out off",
+      "go down",
+      "come down",
+      "give",
+      "below",
+      "down",
+      "descend",
+      "low",
+      "inferior"
+    ],
+    "WordList": [
+      {
+        "Words": "下水",
+        "WordsReading": [
+          "げすい"
+        ],
+        "WordsMeaning": [
+          "sewer system",
+          "drainage"
+        ]
+      },
+      {
+        "Words": "風下",
+        "WordsReading": [
+          "かざしも"
+        ],
+        "WordsMeaning": [
+          "leeward side"
+        ]
+      },
+      {
+        "Words": "下人",
+        "WordsReading": [
+          "げにん"
+        ],
+        "WordsMeaning": [
+          "low-rank person",
+          "menial"
+        ]
+      },
+      {
+        "Words": "下付",
+        "WordsReading": [
+          "かふ"
+        ],
+        "WordsMeaning": [
+          "grant",
+          "issue"
+        ]
+      },
+      {
+        "Words": "下付き",
+        "WordsReading": [
+          "したつき"
+        ],
+        "WordsMeaning": [
+          "subscript"
+        ]
+      },
+      {
+        "Words": "下代",
+        "WordsReading": [
+          "げだい"
+        ],
+        "WordsMeaning": [
+          "wholesale price"
+        ]
+      },
+      {
+        "Words": "下流",
+        "WordsReading": [
+          "かりゅう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "下降",
+        "WordsReading": [
+          "かこう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "落下",
+        "WordsReading": [
+          "らっか"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "下車",
+        "WordsReading": [
+          "げしゃ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "上下",
+        "WordsReading": [
+          "うえした"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "下",
+        "WordsReading": [
+          "した"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "下見",
+        "WordsReading": [
+          "したみ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "川下",
+        "WordsReading": [
+          "かわしも"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "足下",
+        "WordsReading": [
+          "あしもと"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "下げる",
+        "WordsReading": [
+          "さげる"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "下がる",
+        "WordsReading": [
+          "さがる"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "下る",
+        "WordsReading": [
+          "くだる"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "下り",
+        "WordsReading": [
+          "くだり"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "下す",
+        "WordsReading": [
+          "くだす"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "下さる",
+        "WordsReading": [
+          "くださる"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "下ろす",
+        "WordsReading": [
+          "おろす"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "書き下ろす",
+        "WordsReading": [
+          "かきおろす"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "下りる",
+        "WordsReading": [
+          "おりる"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 13,
+    "Kanji": "千",
+    "KanjiImage": "05343_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "せん",
+      "ち"
+    ],
+    "Meaning": [
+      "thousand"
+    ],
+    "WordList": [
+      {
+        "Words": "一千",
+        "WordsReading": [
+          "いっせん"
+        ],
+        "WordsMeaning": [
+          "1000"
+        ]
+      },
+      {
+        "Words": "千人",
+        "WordsReading": [
+          "せんにん"
+        ],
+        "WordsMeaning": [
+          "1000 people"
+        ]
+      },
+      {
+        "Words": "千円",
+        "WordsReading": [
+          "せんえん"
+        ],
+        "WordsMeaning": [
+          "1000 yen"
+        ]
+      },
+      {
+        "Words": "千人力",
+        "WordsReading": [
+          "せんにんりき"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "千差万別",
+        "WordsReading": [
+          "せんさばんべつ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "千草",
+        "WordsReading": [
+          "ちぐさ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "千々に",
+        "WordsReading": [
+          "ちぢに"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 14,
+    "Kanji": "土",
+    "KanjiImage": "0571f_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "ど",
+      "と",
+      "つち"
+    ],
+    "Meaning": [
+      "earth",
+      "soil",
+      "ground",
+      "Turkey"
+    ],
+    "WordList": [
+      {
+        "Words": "土曜日",
+        "WordsReading": [
+          "どようび"
+        ],
+        "WordsMeaning": [
+          "Saturday"
+        ]
+      },
+      {
+        "Words": "土木",
+        "WordsReading": [
+          "どぼく"
+        ],
+        "WordsMeaning": [
+          "civil engineering"
+        ]
+      },
+      {
+        "Words": "土人",
+        "WordsReading": [
+          "どじん"
+        ],
+        "WordsMeaning": [
+          "native",
+          "aborigine"
+        ]
+      },
+      {
+        "Words": "国土",
+        "WordsReading": [
+          "こくど"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "粘土",
+        "WordsReading": [
+          "ねんど"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "土地",
+        "WordsReading": [
+          "とち"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "土",
+        "WordsReading": [
+          "ど"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "赤土",
+        "WordsReading": [
+          "あかつち"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 15,
+    "Kanji": "大",
+    "KanjiImage": "05927_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "だい",
+      "たい",
+      "おおきい",
+      "おお",
+      "おおいに"
+    ],
+    "Meaning": [
+      "big",
+      "large",
+      "very much",
+      "greatly"
+    ],
+    "WordList": [
+      {
+        "Words": "大金",
+        "WordsReading": [
+          "たいきん"
+        ],
+        "WordsMeaning": [
+          "large amount of money"
+        ]
+      },
+      {
+        "Words": "大きさ",
+        "WordsReading": [
+          "おおきさ"
+        ],
+        "WordsMeaning": [
+          "size"
+        ]
+      },
+      {
+        "Words": "大水",
+        "WordsReading": [
+          "おおみず"
+        ],
+        "WordsMeaning": [
+          "flooding",
+          "overflow"
+        ]
+      },
+      {
+        "Words": "大みそか(大晦日)",
+        "WordsReading": [
+          "おおみそか"
+        ],
+        "WordsMeaning": [
+          "New Year's Eve"
+        ]
+      },
+      {
+        "Words": "大人",
+        "WordsReading": [
+          "おとな"
+        ],
+        "WordsMeaning": [
+          "adult"
+        ]
+      },
+      {
+        "Words": "大小",
+        "WordsReading": [
+          "だいしょう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "大胆",
+        "WordsReading": [
+          "だいたん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "拡大",
+        "WordsReading": [
+          "かくだい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "大衆",
+        "WordsReading": [
+          "たいしゅう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "大した",
+        "WordsReading": [
+          "たいした"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "大して",
+        "WordsReading": [
+          "たいして"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "大型",
+        "WordsReading": [
+          "おおがた"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "大通り",
+        "WordsReading": [
+          "おおどおり"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "大きい",
+        "WordsReading": [
+          "おおきい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "大きな",
+        "WordsReading": [
+          "おおきな"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "大いに",
+        "WordsReading": [
+          "おおいに"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 16,
+    "Kanji": "女",
+    "KanjiImage": "05973_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "じょ",
+      "にょ",
+      "にょう",
+      "おんな",
+      "め"
+    ],
+    "Meaning": [
+      "woman",
+      "feminine",
+      "female"
+    ],
+    "WordList": [
+      {
+        "Words": "女性",
+        "WordsReading": [
+          "じょせい"
+        ],
+        "WordsMeaning": [
+          "woman",
+          "feminine gender"
+        ]
+      },
+      {
+        "Words": "長女",
+        "WordsReading": [
+          "ちょうじょ"
+        ],
+        "WordsMeaning": [
+          "eldest daughter"
+        ]
+      },
+      {
+        "Words": "男女",
+        "WordsReading": [
+          "だんじょ"
+        ],
+        "WordsMeaning": [
+          "men and women"
+        ]
+      },
+      {
+        "Words": "女中",
+        "WordsReading": [
+          "じょちゅう"
+        ],
+        "WordsMeaning": [
+          "maid"
+        ]
+      },
+      {
+        "Words": "女の人",
+        "WordsReading": [
+          "おんなのひと"
+        ],
+        "WordsMeaning": [
+          "woman"
+        ]
+      },
+      {
+        "Words": "女子",
+        "WordsReading": [
+          "じょし"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "女流",
+        "WordsReading": [
+          "じょりゅう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "少女",
+        "WordsReading": [
+          "しょうじょ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "女人",
+        "WordsReading": [
+          "にょにん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "天女",
+        "WordsReading": [
+          "てんにょ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "善男善女",
+        "WordsReading": [
+          "ぜんなんぜんにょ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "女房",
+        "WordsReading": [
+          "にょうぼう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "女",
+        "WordsReading": [
+          "おんな"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "女心",
+        "WordsReading": [
+          "おんなごころ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "女らしい",
+        "WordsReading": [
+          "おんならしい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "女神",
+        "WordsReading": [
+          "めがみ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "女々しい",
+        "WordsReading": [
+          "めめしい"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 17,
+    "Kanji": "子",
+    "KanjiImage": "05b50_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "し",
+      "す",
+      "こ"
+    ],
+    "Meaning": [
+      "child",
+      "sign of the rat",
+      "11PM-1AM",
+      "first sign of Chinese zodiac"
+    ],
+    "WordList": [
+      {
+        "Words": "男子",
+        "WordsReading": [
+          "だんし"
+        ],
+        "WordsMeaning": [
+          "boy",
+          "man"
+        ]
+      },
+      {
+        "Words": "男の子",
+        "WordsReading": [
+          "おとこのこ"
+        ],
+        "WordsMeaning": [
+          "boy"
+        ]
+      },
+      {
+        "Words": "女子",
+        "WordsReading": [
+          "じょし"
+        ],
+        "WordsMeaning": [
+          "girl",
+          "woman"
+        ]
+      },
+      {
+        "Words": "女の子",
+        "WordsReading": [
+          "おんなのこ"
+        ],
+        "WordsMeaning": [
+          "girl",
+          "woman"
+        ]
+      },
+      {
+        "Words": "分子",
+        "WordsReading": [
+          "ぶんし"
+        ],
+        "WordsMeaning": [
+          "molecule",
+          "numerator of a fraction"
+        ]
+      },
+      {
+        "Words": "子孫",
+        "WordsReading": [
+          "しそん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "帽子",
+        "WordsReading": [
+          "ぼうし"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "金子",
+        "WordsReading": [
+          "かねこ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "扇子",
+        "WordsReading": [
+          "せんす"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "様子",
+        "WordsReading": [
+          "ようす"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "子",
+        "WordsReading": [
+          "し"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "親子",
+        "WordsReading": [
+          "おやこ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "年子",
+        "WordsReading": [
+          "としご"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 18,
+    "Kanji": "小",
+    "KanjiImage": "05c0f_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "しょう",
+      "ちいさい",
+      "こ",
+      "お"
+    ],
+    "Meaning": [
+      "little",
+      "small"
+    ],
+    "WordList": [
+      {
+        "Words": "小人",
+        "WordsReading": [
+          "こびと",
+          "しょうじん",
+          "しょうにん"
+        ],
+        "WordsMeaning": [
+          "dwarf",
+          "midget",
+          "insignificant person",
+          "small-minded man",
+          "child"
+        ]
+      },
+      {
+        "Words": "大小",
+        "WordsReading": [
+          "だいしょう"
+        ],
+        "WordsMeaning": [
+          "large and small",
+          "size"
+        ]
+      },
+      {
+        "Words": "小金",
+        "WordsReading": [
+          "こがね"
+        ],
+        "WordsMeaning": [
+          "small sum of money",
+          "small fortune"
+        ]
+      },
+      {
+        "Words": "小雨",
+        "WordsReading": [
+          "こさめ"
+        ],
+        "WordsMeaning": [
+          "light rain",
+          "drizzle"
+        ]
+      },
+      {
+        "Words": "小心",
+        "WordsReading": [
+          "しょうしん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "縮小",
+        "WordsReading": [
+          "しゅくしょう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "小さい",
+        "WordsReading": [
+          "ちいさい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "小さな",
+        "WordsReading": [
+          "ちいさな"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "小型",
+        "WordsReading": [
+          "こがた"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "小鳥",
+        "WordsReading": [
+          "ことり"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "小切手",
+        "WordsReading": [
+          "こぎって"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "小川",
+        "WordsReading": [
+          "おがわ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "小暗い",
+        "WordsReading": [
+          "こぐらい"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 19,
+    "Kanji": "山",
+    "KanjiImage": "05c71_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "やま",
+      "さん"
+    ],
+    "Meaning": [
+      "mountain"
+    ],
+    "WordList": [
+      {
+        "Words": "山水",
+        "WordsReading": [
+          "さんすい"
+        ],
+        "WordsMeaning": [
+          "landscape",
+          "natural scenery"
+        ]
+      },
+      {
+        "Words": "火山",
+        "WordsReading": [
+          "かざん"
+        ],
+        "WordsMeaning": [
+          "volcano"
+        ]
+      },
+      {
+        "Words": "下山",
+        "WordsReading": [
+          "げざん"
+        ],
+        "WordsMeaning": [
+          "descent from a mountain"
+        ]
+      },
+      {
+        "Words": "小山",
+        "WordsReading": [
+          "こやま"
+        ],
+        "WordsMeaning": [
+          "hill"
+        ]
+      },
+      {
+        "Words": "山々",
+        "WordsReading": [
+          "やまやま"
+        ],
+        "WordsMeaning": [
+          "mountains"
+        ]
+      },
+      {
+        "Words": "山びこ(山彦)",
+        "WordsReading": [
+          "やまびこ"
+        ],
+        "WordsMeaning": [
+          "echo",
+          "mountain god",
+          "mountain guardian deity"
+        ]
+      },
+      {
+        "Words": "山脈",
+        "WordsReading": [
+          "さんみゃく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "高山",
+        "WordsReading": [
+          "たかやま"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "登山",
+        "WordsReading": [
+          "とざん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "山",
+        "WordsReading": [
+          "やま"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 20,
+    "Kanji": "川",
+    "KanjiImage": "05ddd_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "かわ",
+      "せん"
+    ],
+    "Meaning": [
+      "river",
+      "stream",
+      "river or three-stroke river radical (no. 47)"
+    ],
+    "WordList": [
+      {
+        "Words": "川上",
+        "WordsReading": [
+          "かわかみ"
+        ],
+        "WordsMeaning": [
+          "upstream"
+        ]
+      },
+      {
+        "Words": "川下",
+        "WordsReading": [
+          "かわしも"
+        ],
+        "WordsMeaning": [
+          "downstream"
+        ]
+      },
+      {
+        "Words": "小川",
+        "WordsReading": [
+          "おがわ"
+        ],
+        "WordsMeaning": [
+          "stream",
+          "brook",
+          "creek"
+        ]
+      },
+      {
+        "Words": "ミシシッピー川",
+        "WordsReading": [
+          "みししっぴーがわ"
+        ],
+        "WordsMeaning": [
+          "Mississippi River"
+        ]
+      },
+      {
+        "Words": "川口",
+        "WordsReading": [
+          "かわぐち"
+        ],
+        "WordsMeaning": [
+          "mouth of river",
+          "estuary"
+        ]
+      },
+      {
+        "Words": "川柳",
+        "WordsReading": [
+          "せんりゅう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "河川",
+        "WordsReading": [
+          "かせん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "川",
+        "WordsReading": [
+          "かわ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "川岸",
+        "WordsReading": [
+          "かわぎし"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 21,
+    "Kanji": "中",
+    "KanjiImage": "04e2d_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "なか",
+      "ちゅう",
+      "じゅう"
+    ],
+    "Meaning": [
+      "middle",
+      "inside",
+      "throughout",
+      "in",
+      "mean",
+      "center"
+    ],
+    "WordList": [
+      {
+        "Words": "日本中",
+        "WordsReading": [
+          "にっぽんじゅう",
+          "にほんじゅう"
+        ],
+        "WordsMeaning": [
+          "all over Japan"
+        ]
+      },
+      {
+        "Words": "一日中",
+        "WordsReading": [
+          "いちにちじゅう"
+        ],
+        "WordsMeaning": [
+          "all day long"
+        ]
+      },
+      {
+        "Words": "日中",
+        "WordsReading": [
+          "にっちゅう"
+        ],
+        "WordsMeaning": [
+          "during the daytime",
+          "Japanese-Chinese",
+          "Sino-Japanese"
+        ]
+      },
+      {
+        "Words": "中小",
+        "WordsReading": [
+          "ちゅうしょう"
+        ],
+        "WordsMeaning": [
+          "medium and small",
+          "smaller",
+          "minor"
+        ]
+      },
+      {
+        "Words": "中央",
+        "WordsReading": [
+          "ちゅうおう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "中毒",
+        "WordsReading": [
+          "ちゅうどく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "胸中",
+        "WordsReading": [
+          "きょうちゅう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "○○中",
+        "WordsReading": [
+          "まるまるちゅう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "中",
+        "WordsReading": [
+          "なか"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "中庭",
+        "WordsReading": [
+          "なかにわ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "真ん中",
+        "WordsReading": [
+          "まんなか"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 22,
+    "Kanji": "五",
+    "KanjiImage": "04e94_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "ご",
+      "いつつ",
+      "いつ"
+    ],
+    "Meaning": [
+      "five"
+    ],
+    "WordList": [
+      {
+        "Words": "五人",
+        "WordsReading": [
+          "ごにん"
+        ],
+        "WordsMeaning": [
+          "5 people"
+        ]
+      },
+      {
+        "Words": "五日",
+        "WordsReading": [
+          "いつか"
+        ],
+        "WordsMeaning": [
+          "5 days",
+          "5th of the month"
+        ]
+      },
+      {
+        "Words": "三々五々",
+        "WordsReading": [
+          "さんさんごご"
+        ],
+        "WordsMeaning": [
+          "in small groups",
+          "by twos and threes"
+        ]
+      },
+      {
+        "Words": "五穀",
+        "WordsReading": [
+          "ごこく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "五色",
+        "WordsReading": [
+          "ごしき"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "五目飯",
+        "WordsReading": [
+          "ごもくめし"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "五つ",
+        "WordsReading": [
+          "いつつ"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 23,
+    "Kanji": "今",
+    "KanjiImage": "04eca_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "こん",
+      "きん",
+      "いま"
+    ],
+    "Meaning": [
+      "now"
+    ],
+    "WordList": [
+      {
+        "Words": "今日",
+        "WordsReading": [
+          "こんにち",
+          "きょう"
+        ],
+        "WordsMeaning": [
+          "today"
+        ]
+      },
+      {
+        "Words": "今月",
+        "WordsReading": [
+          "こんげつ"
+        ],
+        "WordsMeaning": [
+          "this month"
+        ]
+      },
+      {
+        "Words": "今年",
+        "WordsReading": [
+          "ことし"
+        ],
+        "WordsMeaning": [
+          "this year"
+        ]
+      },
+      {
+        "Words": "今後",
+        "WordsReading": [
+          "こんご"
+        ],
+        "WordsMeaning": [
+          "after this",
+          "from now on"
+        ]
+      },
+      {
+        "Words": "今ごろ",
+        "WordsReading": [
+          "いまごろ"
+        ],
+        "WordsMeaning": [
+          "about this time"
+        ]
+      },
+      {
+        "Words": "今朝",
+        "WordsReading": [
+          "けさ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "昨今",
+        "WordsReading": [
+          "さっこん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "今上",
+        "WordsReading": [
+          "いまがみ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "今",
+        "WordsReading": [
+          "いま"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "今し方",
+        "WordsReading": [
+          "いましがた"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 24,
+    "Kanji": "六",
+    "KanjiImage": "0516d_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "ろく",
+      "むっつ",
+      "むつ",
+      "む",
+      "むい"
+    ],
+    "Meaning": [
+      "six"
+    ],
+    "WordList": [
+      {
+        "Words": "六人",
+        "WordsReading": [
+          "ろくにん"
+        ],
+        "WordsMeaning": [
+          "6 people"
+        ]
+      },
+      {
+        "Words": "六日",
+        "WordsReading": [
+          "むいか"
+        ],
+        "WordsMeaning": [
+          "6 days",
+          "6th of the month"
+        ]
+      },
+      {
+        "Words": "六月",
+        "WordsReading": [
+          "ろくがつ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "六法",
+        "WordsReading": [
+          "ろっぽう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "丈六",
+        "WordsReading": [
+          "じょうろく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "六月目",
+        "WordsReading": [
+          "ろくがつめ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "六つ切り",
+        "WordsReading": [
+          "むつぎり"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "六つ",
+        "WordsReading": [
+          "むっつ"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 25,
+    "Kanji": "円",
+    "KanjiImage": "05186_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "えん",
+      "まるい"
+    ],
+    "Meaning": [
+      "circle",
+      "yen",
+      "round"
+    ],
+    "WordList": [
+      {
+        "Words": "一円",
+        "WordsReading": [
+          "いちえん"
+        ],
+        "WordsMeaning": [
+          "1 yen"
+        ]
+      },
+      {
+        "Words": "円い",
+        "WordsReading": [
+          "まるい"
+        ],
+        "WordsMeaning": [
+          "round"
+        ]
+      },
+      {
+        "Words": "十円",
+        "WordsReading": [
+          "じゅうえん"
+        ],
+        "WordsMeaning": [
+          "10 yen"
+        ]
+      },
+      {
+        "Words": "円卓",
+        "WordsReading": [
+          "えんたく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "円熟",
+        "WordsReading": [
+          "えんじゅく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "円さ",
+        "WordsReading": [
+          "えんさ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "円み",
+        "WordsReading": [
+          "まるみ"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 26,
+    "Kanji": "午",
+    "KanjiImage": "05348_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "ご"
+    ],
+    "Meaning": [
+      "noon",
+      "sign of the horse",
+      "11AM-1PM",
+      "seventh sign of Chinese zodiac"
+    ],
+    "WordList": [
+      {
+        "Words": "午前",
+        "WordsReading": [
+          "ごぜん"
+        ],
+        "WordsMeaning": [
+          "A.M"
+        ]
+      },
+      {
+        "Words": "午後",
+        "WordsReading": [
+          "ごご"
+        ],
+        "WordsMeaning": [
+          "P.M",
+          "afternoon"
+        ]
+      },
+      {
+        "Words": "午前中",
+        "WordsReading": [
+          "ごぜんちゅう"
+        ],
+        "WordsMeaning": [
+          "all morning",
+          "before noon"
+        ]
+      },
+      {
+        "Words": "午前も午後も",
+        "WordsReading": [
+          "ごぜんもごごも"
+        ],
+        "WordsMeaning": [
+          "both morning and afternoon"
+        ]
+      },
+      {
+        "Words": "午の年",
+        "WordsReading": [
+          "うまのとし"
+        ],
+        "WordsMeaning": [
+          "year of the Horse"
+        ]
+      },
+      {
+        "Words": "正午",
+        "WordsReading": [
+          "しょうご"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "子午線",
+        "WordsReading": [
+          "しごせん"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 27,
+    "Kanji": "友",
+    "KanjiImage": "053cb_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "ゆう",
+      "とも"
+    ],
+    "Meaning": [
+      "friend"
+    ],
+    "WordList": [
+      {
+        "Words": "友人",
+        "WordsReading": [
+          "ゆうじん"
+        ],
+        "WordsMeaning": [
+          "friend"
+        ]
+      },
+      {
+        "Words": "学友",
+        "WordsReading": [
+          "がくゆう"
+        ],
+        "WordsMeaning": [
+          "fellow student",
+          "classmate",
+          "alumnus"
+        ]
+      },
+      {
+        "Words": "親友",
+        "WordsReading": [
+          "しんゆう"
+        ],
+        "WordsMeaning": [
+          "close friend"
+        ]
+      },
+      {
+        "Words": "友好",
+        "WordsReading": [
+          "ゆうこう"
+        ],
+        "WordsMeaning": [
+          "friendship"
+        ]
+      },
+      {
+        "Words": "友情",
+        "WordsReading": [
+          "ゆうじょう"
+        ],
+        "WordsMeaning": [
+          "friendliness",
+          "friendship"
+        ]
+      },
+      {
+        "Words": "友",
+        "WordsReading": [
+          "とも"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 28,
+    "Kanji": "天",
+    "KanjiImage": "05929_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "てん",
+      "あめ",
+      "あま"
+    ],
+    "Meaning": [
+      "heaven",
+      "heavens",
+      "sky",
+      "imperial"
+    ],
+    "WordList": [
+      {
+        "Words": "天気",
+        "WordsReading": [
+          "てんき"
+        ],
+        "WordsMeaning": [
+          "weather"
+        ]
+      },
+      {
+        "Words": "天文学",
+        "WordsReading": [
+          "てんもんがく"
+        ],
+        "WordsMeaning": [
+          "astronomy"
+        ]
+      },
+      {
+        "Words": "天国",
+        "WordsReading": [
+          "てんごく"
+        ],
+        "WordsMeaning": [
+          "paradise"
+        ]
+      },
+      {
+        "Words": "天性",
+        "WordsReading": [
+          "てんせい"
+        ],
+        "WordsMeaning": [
+          "nature",
+          "natural construction"
+        ]
+      },
+      {
+        "Words": "天の川",
+        "WordsReading": [
+          "あまのがわ"
+        ],
+        "WordsMeaning": [
+          "Milky Way"
+        ]
+      },
+      {
+        "Words": "天地",
+        "WordsReading": [
+          "てんち"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "天然",
+        "WordsReading": [
+          "てんねん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "雨天",
+        "WordsReading": [
+          "うてん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "天",
+        "WordsReading": [
+          "てん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "天下り",
+        "WordsReading": [
+          "あまくだり"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 29,
+    "Kanji": "日",
+    "KanjiImage": "065e5_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "にち",
+      "じつ",
+      "ひ",
+      "か"
+    ],
+    "Meaning": [
+      "day",
+      "sun",
+      "Japan",
+      "counter for days"
+    ],
+    "WordList": [
+      {
+        "Words": "一日",
+        "WordsReading": [
+          "いちにち"
+        ],
+        "WordsMeaning": [
+          "1 day"
+        ]
+      },
+      {
+        "Words": "二日",
+        "WordsReading": [
+          "ふつか"
+        ],
+        "WordsMeaning": [
+          "2 days",
+          "2nd of the month"
+        ]
+      },
+      {
+        "Words": "日時",
+        "WordsReading": [
+          "にちじ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "日光",
+        "WordsReading": [
+          "にっこう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "毎日",
+        "WordsReading": [
+          "まいにち"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "連日",
+        "WordsReading": [
+          "れんじつ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "平日",
+        "WordsReading": [
+          "へいじつ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "休日",
+        "WordsReading": [
+          "きゅうじつ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "日",
+        "WordsReading": [
+          "ひ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "日帰り",
+        "WordsReading": [
+          "ひがえり"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "月曜日",
+        "WordsReading": [
+          "げつようび"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "三日",
+        "WordsReading": [
+          "みっか"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "十日",
+        "WordsReading": [
+          "とおか"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 30,
+    "Kanji": "月",
+    "KanjiImage": "06708_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "げつ",
+      "つき",
+      "がつ"
+    ],
+    "Meaning": [
+      "moon",
+      "month"
+    ],
+    "WordList": [
+      {
+        "Words": "一月",
+        "WordsReading": [
+          "いちがつ"
+        ],
+        "WordsMeaning": [
+          "January"
+        ]
+      },
+      {
+        "Words": "いヵ月",
+        "WordsReading": [
+          "いっかげつ"
+        ],
+        "WordsMeaning": [
+          "1 month"
+        ]
+      },
+      {
+        "Words": "月曜",
+        "WordsReading": [
+          "げつよう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "明月",
+        "WordsReading": [
+          "めいげつ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "歳月",
+        "WordsReading": [
+          "さいげつ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "正月",
+        "WordsReading": [
+          "しょうがつ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "九月",
+        "WordsReading": [
+          "くがつ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "月",
+        "WordsReading": [
+          "つき"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "月見",
+        "WordsReading": [
+          "つきみ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "三日月",
+        "WordsReading": [
+          "みかづき"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 31,
+    "Kanji": "木",
+    "KanjiImage": "06728_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "もく",
+      "ぼく",
+      "き",
+      "こ"
+    ],
+    "Meaning": [
+      "tree",
+      "wood"
+    ],
+    "WordList": [
+      {
+        "Words": "木曜日",
+        "WordsReading": [
+          "もくようび"
+        ],
+        "WordsMeaning": [
+          "Thursday"
+        ]
+      },
+      {
+        "Words": "木こり",
+        "WordsReading": [
+          "きこり"
+        ],
+        "WordsMeaning": [
+          "Woodcutter",
+          "lumberjack",
+          "logger"
+        ]
+      },
+      {
+        "Words": "木々",
+        "WordsReading": [
+          "きぎ"
+        ],
+        "WordsMeaning": [
+          "every tree",
+          "many trees"
+        ]
+      },
+      {
+        "Words": "千木",
+        "WordsReading": [
+          "ちぎ"
+        ],
+        "WordsMeaning": [
+          "ornamental crossbeams on a Shinto shrine"
+        ]
+      },
+      {
+        "Words": "木石",
+        "WordsReading": [
+          "ぼくせき"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "大木",
+        "WordsReading": [
+          "おおき"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "土木",
+        "WordsReading": [
+          "どぼく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "木造",
+        "WordsReading": [
+          "もくぞう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "樹木",
+        "WordsReading": [
+          "じゅもく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "材木",
+        "WordsReading": [
+          "ざいもく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "木",
+        "WordsReading": [
+          "き"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "並木",
+        "WordsReading": [
+          "なみき"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "拍子木",
+        "WordsReading": [
+          "ひょうしぎ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "木立",
+        "WordsReading": [
+          "こだち"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "木陰",
+        "WordsReading": [
+          "こかげ"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 32,
+    "Kanji": "水",
+    "KanjiImage": "06c34_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "すい",
+      "みず"
+    ],
+    "Meaning": [
+      "water"
+    ],
+    "WordList": [
+      {
+        "Words": "水曜日",
+        "WordsReading": [
+          "すいようび"
+        ],
+        "WordsMeaning": [
+          "Wednesday"
+        ]
+      },
+      {
+        "Words": "水がめ(水瓶)",
+        "WordsReading": [
+          "みずがめ"
+        ],
+        "WordsMeaning": [
+          "water jug",
+          "water jar"
+        ]
+      },
+      {
+        "Words": "水かさ(水嵩)",
+        "WordsReading": [
+          "みずかさ"
+        ],
+        "WordsMeaning": [
+          "Volume of water"
+        ]
+      },
+      {
+        "Words": "水分",
+        "WordsReading": [
+          "すいぶん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "水陸",
+        "WordsReading": [
+          "すいりく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "海水",
+        "WordsReading": [
+          "かいすい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "水",
+        "WordsReading": [
+          "みず"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "水色",
+        "WordsReading": [
+          "みずいろ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "水浴び",
+        "WordsReading": [
+          "みずあび"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 33,
+    "Kanji": "火",
+    "KanjiImage": "0706b_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "ひ",
+      "か",
+      "ほ"
+    ],
+    "Meaning": [
+      "fire"
+    ],
+    "WordList": [
+      {
+        "Words": "火曜日",
+        "WordsReading": [
+          "かようび"
+        ],
+        "WordsMeaning": [
+          "Tuesday"
+        ]
+      },
+      {
+        "Words": "点火",
+        "WordsReading": [
+          "てんか"
+        ],
+        "WordsMeaning": [
+          "ignition",
+          "lighting",
+          "firing",
+          "setting off"
+        ]
+      },
+      {
+        "Words": "発火",
+        "WordsReading": [
+          "はっか"
+        ],
+        "WordsMeaning": [
+          "ignition",
+          "combustion",
+          "catching fire"
+        ]
+      },
+      {
+        "Words": "火口",
+        "WordsReading": [
+          "ひぐち"
+        ],
+        "WordsMeaning": [
+          "burner",
+          "nozzle",
+          "origin of fire"
+        ]
+      },
+      {
+        "Words": "土のう(土嚢)",
+        "WordsReading": [
+          "どのう"
+        ],
+        "WordsMeaning": [
+          "sandbag"
+        ]
+      },
+      {
+        "Words": "火災",
+        "WordsReading": [
+          "かさい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "灯火",
+        "WordsReading": [
+          "とうか"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "火",
+        "WordsReading": [
+          "ひ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "火花",
+        "WordsReading": [
+          "ひばな"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "炭火",
+        "WordsReading": [
+          "すみび"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "火影",
+        "WordsReading": [
+          "ほかげ"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 34,
+    "Kanji": "父",
+    "KanjiImage": "07236_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "ふ",
+      "ちち"
+    ],
+    "Meaning": [
+      "father"
+    ],
+    "WordList": [
+      {
+        "Words": "父母",
+        "WordsReading": [
+          "ふぼ"
+        ],
+        "WordsMeaning": [
+          "father and mother"
+        ]
+      },
+      {
+        "Words": "父子",
+        "WordsReading": [
+          "ふし"
+        ],
+        "WordsMeaning": [
+          "father and child"
+        ]
+      },
+      {
+        "Words": "父方",
+        "WordsReading": [
+          "ちちかた"
+        ],
+        "WordsMeaning": [
+          "parental"
+        ]
+      },
+      {
+        "Words": "お父さん",
+        "WordsReading": [
+          "おとうさん"
+        ],
+        "WordsMeaning": [
+          "father"
+        ]
+      },
+      {
+        "Words": "父兄",
+        "WordsReading": [
+          "ふけい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "祖父",
+        "WordsReading": [
+          "そふ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "父",
+        "WordsReading": [
+          "ちち"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "父親",
+        "WordsReading": [
+          "ちちおや"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 35,
+    "Kanji": "出",
+    "KanjiImage": "051fa_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "でる",
+      "だす",
+      "しゅつ",
+      "すい"
+    ],
+    "Meaning": [
+      "take out",
+      "send",
+      "go out",
+      "come out",
+      "exit",
+      "leave",
+      "put out",
+      "protrude"
+    ],
+    "WordList": [
+      {
+        "Words": "出火",
+        "WordsReading": [
+          "しゅっか"
+        ],
+        "WordsMeaning": [
+          "outbreak of fire"
+        ]
+      },
+      {
+        "Words": "出入り",
+        "WordsReading": [
+          "でいり"
+        ],
+        "WordsMeaning": [
+          "coming and going of people"
+        ]
+      },
+      {
+        "Words": "人出",
+        "WordsReading": [
+          "ひとで"
+        ],
+        "WordsMeaning": [
+          "tumout",
+          "crowds"
+        ]
+      },
+      {
+        "Words": "日の出",
+        "WordsReading": [
+          "ひので"
+        ],
+        "WordsMeaning": [
+          "sunrise"
+        ]
+      },
+      {
+        "Words": "出入",
+        "WordsReading": [
+          "でいり"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "出現",
+        "WordsReading": [
+          "しゅつげん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "提出",
+        "WordsReading": [
+          "ていしゅつ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "出納",
+        "WordsReading": [
+          "すいとう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "出る",
+        "WordsReading": [
+          "でる"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "出窓",
+        "WordsReading": [
+          "でまど"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "遠出",
+        "WordsReading": [
+          "とおで"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "出す",
+        "WordsReading": [
+          "だす"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 36,
+    "Kanji": "北",
+    "KanjiImage": "05317_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "きた",
+      "ほく"
+    ],
+    "Meaning": [
+      "north"
+    ],
+    "WordList": [
+      {
+        "Words": "北方",
+        "WordsReading": [
+          "ほっぽう"
+        ],
+        "WordsMeaning": [
+          "the northward",
+          "north"
+        ]
+      },
+      {
+        "Words": "北風",
+        "WordsReading": [
+          "きたかぜ",
+          "ほくふう"
+        ],
+        "WordsMeaning": [
+          "wind from the north"
+        ]
+      },
+      {
+        "Words": "東北",
+        "WordsReading": [
+          "とうほく"
+        ],
+        "WordsMeaning": [
+          "Tohoku Region"
+        ]
+      },
+      {
+        "Words": "北東",
+        "WordsReading": [
+          "ほくとう"
+        ],
+        "WordsMeaning": [
+          "northeast"
+        ]
+      },
+      {
+        "Words": "北北東",
+        "WordsReading": [
+          "ほくほくとう"
+        ],
+        "WordsMeaning": [
+          "north northwest"
+        ]
+      },
+      {
+        "Words": "北進",
+        "WordsReading": [
+          "ほくしん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "敗北",
+        "WordsReading": [
+          "はいぼく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "北",
+        "WordsReading": [
+          "きた"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "北半球",
+        "WordsReading": [
+          "きたはんきゅう"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 37,
+    "Kanji": "半",
+    "KanjiImage": "0534a_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "はん",
+      "なかば"
+    ],
+    "Meaning": [
+      "half",
+      "",
+      "middle",
+      "odd number",
+      "semi-",
+      "part-"
+    ],
+    "WordList": [
+      {
+        "Words": "半分",
+        "WordsReading": [
+          "はんぶん"
+        ],
+        "WordsMeaning": [
+          "half"
+        ]
+      },
+      {
+        "Words": "半年",
+        "WordsReading": [
+          "はんとし"
+        ],
+        "WordsMeaning": [
+          "half a year",
+          "6 months"
+        ]
+      },
+      {
+        "Words": "三時半",
+        "WordsReading": [
+          "さんじはん"
+        ],
+        "WordsMeaning": [
+          "3:30"
+        ]
+      },
+      {
+        "Words": "前半",
+        "WordsReading": [
+          "ぜんはん",
+          "ぜんぱん"
+        ],
+        "WordsMeaning": [
+          "first half"
+        ]
+      },
+      {
+        "Words": "大半",
+        "WordsReading": [
+          "だいはん"
+        ],
+        "WordsMeaning": [
+          "greater part",
+          "majority"
+        ]
+      },
+      {
+        "Words": "半面",
+        "WordsReading": [
+          "はんめん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "半ば",
+        "WordsReading": [
+          "なかば"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 38,
+    "Kanji": "右",
+    "KanjiImage": "053f3_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "ゆ",
+      "みぎ",
+      "う",
+      "ゆう"
+    ],
+    "Meaning": [
+      "right"
+    ],
+    "WordList": [
+      {
+        "Words": "右方",
+        "WordsReading": [
+          "うほう"
+        ],
+        "WordsMeaning": [
+          "right side"
+        ]
+      },
+      {
+        "Words": "左右",
+        "WordsReading": [
+          "さゆう"
+        ],
+        "WordsMeaning": [
+          "left and right",
+          "control"
+        ]
+      },
+      {
+        "Words": "右手",
+        "WordsReading": [
+          "みぎて"
+        ],
+        "WordsMeaning": [
+          "right hand",
+          "on the right"
+        ]
+      },
+      {
+        "Words": "右足",
+        "WordsReading": [
+          "みぎあし"
+        ],
+        "WordsMeaning": [
+          "right foot",
+          "right leg"
+        ]
+      },
+      {
+        "Words": "右から左へ",
+        "WordsReading": [
+          "みぎからひだれへ"
+        ],
+        "WordsMeaning": [
+          "from right to left",
+          "quickly"
+        ]
+      },
+      {
+        "Words": "右岸",
+        "WordsReading": [
+          "うがん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "右折",
+        "WordsReading": [
+          "うせつ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "右派",
+        "WordsReading": [
+          "うは"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "座右",
+        "WordsReading": [
+          "ざゆう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "右",
+        "WordsReading": [
+          "みぎ"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 39,
+    "Kanji": "四",
+    "KanjiImage": "056db_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "し",
+      "よん",
+      "よ",
+      "よっつ",
+      "よつ"
+    ],
+    "Meaning": [
+      "four"
+    ],
+    "WordList": [
+      {
+        "Words": "四人",
+        "WordsReading": [
+          "よにん"
+        ],
+        "WordsMeaning": [
+          "4 people"
+        ]
+      },
+      {
+        "Words": "四日",
+        "WordsReading": [
+          "よっか"
+        ],
+        "WordsMeaning": [
+          "4 days",
+          "4th of the month"
+        ]
+      },
+      {
+        "Words": "三、四日",
+        "WordsReading": [
+          "さんよっか"
+        ],
+        "WordsMeaning": [
+          "3 or 4 days"
+        ]
+      },
+      {
+        "Words": "三、四人",
+        "WordsReading": [
+          "さんよにん"
+        ],
+        "WordsMeaning": [
+          "3 or 4 people"
+        ]
+      },
+      {
+        "Words": "四つんばい",
+        "WordsReading": [
+          "よつんばい"
+        ],
+        "WordsMeaning": [
+          "on all fours"
+        ]
+      },
+      {
+        "Words": "四角",
+        "WordsReading": [
+          "しかく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "四季",
+        "WordsReading": [
+          "しき"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "四十七士",
+        "WordsReading": [
+          "よんじゅうななし"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "四日よっか",
+        "WordsReading": [
+          "よっかよっか"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "四つ角",
+        "WordsReading": [
+          "よつかど"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "四つ",
+        "WordsReading": [
+          "よっつ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "四回",
+        "WordsReading": [
+          "よんかい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "四階",
+        "WordsReading": [
+          "よんかい"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 40,
+    "Kanji": "外",
+    "KanjiImage": "05916_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "がい",
+      "げ",
+      "そと",
+      "ほか",
+      "はずす",
+      "はずれる"
+    ],
+    "Meaning": [
+      "outside",
+      "other",
+      "slip off",
+      "miss"
+    ],
+    "WordList": [
+      {
+        "Words": "外国人(外人)",
+        "WordsReading": [
+          "がいこくじん"
+        ],
+        "WordsMeaning": [
+          "foreigner"
+        ]
+      },
+      {
+        "Words": "外来語",
+        "WordsReading": [
+          "がいらいご"
+        ],
+        "WordsMeaning": [
+          "word of foreign origin",
+          "loanword"
+        ]
+      },
+      {
+        "Words": "外出",
+        "WordsReading": [
+          "がいしゅつ"
+        ],
+        "WordsMeaning": [
+          "go out"
+        ]
+      },
+      {
+        "Words": "以外",
+        "WordsReading": [
+          "いがい"
+        ],
+        "WordsMeaning": [
+          "besides",
+          "except for"
+        ]
+      },
+      {
+        "Words": "海外",
+        "WordsReading": [
+          "かいがい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "除外",
+        "WordsReading": [
+          "じょがい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "外科",
+        "WordsReading": [
+          "げか"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "外題",
+        "WordsReading": [
+          "げだい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "外道",
+        "WordsReading": [
+          "げどう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "外",
+        "WordsReading": [
+          "そと"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "外囲い",
+        "WordsReading": [
+          "そとがこい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "その外",
+        "WordsReading": [
+          "そのそと"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "外す",
+        "WordsReading": [
+          "はずす"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "踏み外す",
+        "WordsReading": [
+          "ふみはずす"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "外れる",
+        "WordsReading": [
+          "はずれる"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "町外れ",
+        "WordsReading": [
+          "まちはずれ"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 41,
+    "Kanji": "左",
+    "KanjiImage": "05de6_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "さ",
+      "ひだり"
+    ],
+    "Meaning": [
+      "left"
+    ],
+    "WordList": [
+      {
+        "Words": "左方",
+        "WordsReading": [
+          "さほう"
+        ],
+        "WordsMeaning": [
+          "left side"
+        ]
+      },
+      {
+        "Words": "左手",
+        "WordsReading": [
+          "ひだりて"
+        ],
+        "WordsMeaning": [
+          "left hand",
+          "on the left"
+        ]
+      },
+      {
+        "Words": "左足",
+        "WordsReading": [
+          "ひだりあし"
+        ],
+        "WordsMeaning": [
+          "left foot",
+          "left leg"
+        ]
+      },
+      {
+        "Words": "左目",
+        "WordsReading": [
+          "ひだりめ"
+        ],
+        "WordsMeaning": [
+          "left eye"
+        ]
+      },
+      {
+        "Words": "左上",
+        "WordsReading": [
+          "ひだりうえ"
+        ],
+        "WordsMeaning": [
+          "upper left"
+        ]
+      },
+      {
+        "Words": "左右",
+        "WordsReading": [
+          "さゆう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "左翼",
+        "WordsReading": [
+          "さよく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "左遷",
+        "WordsReading": [
+          "させん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "左",
+        "WordsReading": [
+          "ひだり"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "左利き",
+        "WordsReading": [
+          "ひだりきき"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 42,
+    "Kanji": "本",
+    "KanjiImage": "0672c_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "ほん",
+      "もと"
+    ],
+    "Meaning": [
+      "book",
+      "origin",
+      "main",
+      "this",
+      "counter for long object",
+      "present",
+      "true",
+      "real",
+      "counter for long cylindrical things"
+    ],
+    "WordList": [
+      {
+        "Words": "日本",
+        "WordsReading": [
+          "にほん",
+          "にっぽん"
+        ],
+        "WordsMeaning": [
+          "Japan"
+        ]
+      },
+      {
+        "Words": "日本人",
+        "WordsReading": [
+          "にほんじん",
+          "にっぽんじん"
+        ],
+        "WordsMeaning": [
+          "a Japanese"
+        ]
+      },
+      {
+        "Words": "本日",
+        "WordsReading": [
+          "ほんじつ"
+        ],
+        "WordsMeaning": [
+          "today"
+        ]
+      },
+      {
+        "Words": "本土",
+        "WordsReading": [
+          "ほんど"
+        ],
+        "WordsMeaning": [
+          "mainland"
+        ]
+      },
+      {
+        "Words": "ビール六本",
+        "WordsReading": [
+          "びーるろっぽん"
+        ],
+        "WordsMeaning": [
+          "6 bottles of beer"
+        ]
+      },
+      {
+        "Words": "本質",
+        "WordsReading": [
+          "ほんしつ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "本来",
+        "WordsReading": [
+          "ほんらい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "資本",
+        "WordsReading": [
+          "しほん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "本",
+        "WordsReading": [
+          "ほん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "旗本",
+        "WordsReading": [
+          "はたもと"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 43,
+    "Kanji": "母",
+    "KanjiImage": "06bcd_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "ぼ",
+      "ほは",
+      "はは"
+    ],
+    "Meaning": [
+      "mother"
+    ],
+    "WordList": [
+      {
+        "Words": "母子",
+        "WordsReading": [
+          "ぼし"
+        ],
+        "WordsMeaning": [
+          "mother and child"
+        ]
+      },
+      {
+        "Words": "生母",
+        "WordsReading": [
+          "せいぼ"
+        ],
+        "WordsMeaning": [
+          "one's biological mother"
+        ]
+      },
+      {
+        "Words": "母国語",
+        "WordsReading": [
+          "ぼこくご"
+        ],
+        "WordsMeaning": [
+          "one's mother tongue"
+        ]
+      },
+      {
+        "Words": "母方",
+        "WordsReading": [
+          "ははかた"
+        ],
+        "WordsMeaning": [
+          "maternal"
+        ]
+      },
+      {
+        "Words": "お母さん",
+        "WordsReading": [
+          "おかあさん"
+        ],
+        "WordsMeaning": [
+          "mother"
+        ]
+      },
+      {
+        "Words": "母性",
+        "WordsReading": [
+          "ぼせい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "父母",
+        "WordsReading": [
+          "ふぼ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "祖母",
+        "WordsReading": [
+          "そぼ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "母",
+        "WordsReading": [
+          "はは"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "母親",
+        "WordsReading": [
+          "ははおや"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 44,
+    "Kanji": "生",
+    "KanjiImage": "0751f_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "なま",
+      "せい",
+      "しょう",
+      "いきる",
+      "いける",
+      "いかす",
+      "うむ",
+      "うまれる",
+      "はやす",
+      "はえる",
+      "おう",
+      "き"
+    ],
+    "Meaning": [
+      "be alive",
+      "revive",
+      "bring to life",
+      "let live",
+      "bear(a child)",
+      "be born",
+      "grow",
+      "raw",
+      "draft",
+      "pure",
+      "life",
+      "genuine",
+      "birth"
+    ],
+    "WordList": [
+      {
+        "Words": "人生",
+        "WordsReading": [
+          "じんせい"
+        ],
+        "WordsMeaning": [
+          "human life"
+        ]
+      },
+      {
+        "Words": "一生",
+        "WordsReading": [
+          "いっしょう"
+        ],
+        "WordsMeaning": [
+          "one's whole life"
+        ]
+      },
+      {
+        "Words": "生ビール",
+        "WordsReading": [
+          "なまびーる"
+        ],
+        "WordsMeaning": [
+          "draft beer"
+        ]
+      },
+      {
+        "Words": "生える",
+        "WordsReading": [
+          "はえる"
+        ],
+        "WordsMeaning": [
+          "to grow",
+          "to spring up",
+          "to sprout"
+        ]
+      },
+      {
+        "Words": "生活",
+        "WordsReading": [
+          "せいかつ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "発生",
+        "WordsReading": [
+          "はっせい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "先生",
+        "WordsReading": [
+          "せんせい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "生滅",
+        "WordsReading": [
+          "しょうめつ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "誕生",
+        "WordsReading": [
+          "たんじょう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "生きる",
+        "WordsReading": [
+          "いきる"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "長生き",
+        "WordsReading": [
+          "ながいき"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "生かす",
+        "WordsReading": [
+          "いかす"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "生ける",
+        "WordsReading": [
+          "いける"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "生け捕り",
+        "WordsReading": [
+          "いけどり"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "生まれる",
+        "WordsReading": [
+          "うまれる"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "生まれ",
+        "WordsReading": [
+          "うまれ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "生む",
+        "WordsReading": [
+          "うむ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "生い立ち",
+        "WordsReading": [
+          "おいたち"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "生い茂る",
+        "WordsReading": [
+          "おいしげる"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "芽生える",
+        "WordsReading": [
+          "めばえる"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "生やす",
+        "WordsReading": [
+          "はやす"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "生糸",
+        "WordsReading": [
+          "きいと"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "生地",
+        "WordsReading": [
+          "きじ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "生一本",
+        "WordsReading": [
+          "きいっぽん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "生の野菜",
+        "WordsReading": [
+          "なまのやさい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "生水",
+        "WordsReading": [
+          "なまみず"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "生々しい",
+        "WordsReading": [
+          "なまなましい"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 45,
+    "Kanji": "白",
+    "KanjiImage": "0767d_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "はく",
+      "びゃく",
+      "しろい",
+      "しろ",
+      "しら"
+    ],
+    "Meaning": [
+      "white"
+    ],
+    "WordList": [
+      {
+        "Words": "白紙",
+        "WordsReading": [
+          "はくし"
+        ],
+        "WordsMeaning": [
+          "white paper",
+          "blank paper"
+        ]
+      },
+      {
+        "Words": "白書",
+        "WordsReading": [
+          "はくしょ"
+        ],
+        "WordsMeaning": [
+          "a white paper",
+          "report"
+        ]
+      },
+      {
+        "Words": "白人",
+        "WordsReading": [
+          "はくじん"
+        ],
+        "WordsMeaning": [
+          "a white",
+          "Caucasian"
+        ]
+      },
+      {
+        "Words": "自白",
+        "WordsReading": [
+          "じはく"
+        ],
+        "WordsMeaning": [
+          "confession",
+          "admission"
+        ]
+      },
+      {
+        "Words": "空白",
+        "WordsReading": [
+          "くうはく"
+        ],
+        "WordsMeaning": [
+          "a blank",
+          "vacuum"
+        ]
+      },
+      {
+        "Words": "白髪",
+        "WordsReading": [
+          "しらが"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "紅白",
+        "WordsReading": [
+          "こうはく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "明白",
+        "WordsReading": [
+          "めいはく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "黒白",
+        "WordsReading": [
+          "くろしろ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "白",
+        "WordsReading": [
+          "しろ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "白黒",
+        "WordsReading": [
+          "しろくろ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "真っ白",
+        "WordsReading": [
+          "まっしろ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "白壁",
+        "WordsReading": [
+          "しらかべ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "白む",
+        "WordsReading": [
+          "しらむ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "白ける",
+        "WordsReading": [
+          "しらける"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "白い",
+        "WordsReading": [
+          "しろい"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 46,
+    "Kanji": "休",
+    "KanjiImage": "04f11_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "やすむ",
+      "やすめる",
+      "きゅう",
+      "やすまる"
+    ],
+    "Meaning": [
+      "rest",
+      "give it a rest",
+      "be rested",
+      "day off",
+      "retire",
+      "sleep"
+    ],
+    "WordList": [
+      {
+        "Words": "休日",
+        "WordsReading": [
+          "きゅうじつ"
+        ],
+        "WordsMeaning": [
+          "holiday",
+          "day off"
+        ]
+      },
+      {
+        "Words": "一休み",
+        "WordsReading": [
+          "ひとやすみ"
+        ],
+        "WordsMeaning": [
+          "short rest"
+        ]
+      },
+      {
+        "Words": "中休み",
+        "WordsReading": [
+          "なかやすみ"
+        ],
+        "WordsMeaning": [
+          "a break",
+          "recess"
+        ]
+      },
+      {
+        "Words": "休み中",
+        "WordsReading": [
+          "やすみちゅう"
+        ],
+        "WordsMeaning": [
+          "Closed"
+        ]
+      },
+      {
+        "Words": "休止",
+        "WordsReading": [
+          "きゅうし"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "休憩",
+        "WordsReading": [
+          "きゅうけい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "定休",
+        "WordsReading": [
+          "ていきゅう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "休む",
+        "WordsReading": [
+          "やすむ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "休み",
+        "WordsReading": [
+          "やすみ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "休まる",
+        "WordsReading": [
+          "やすまる"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "休める",
+        "WordsReading": [
+          "やすめる"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "気休め",
+        "WordsReading": [
+          "きやすめ"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 47,
+    "Kanji": "先",
+    "KanjiImage": "05148_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "せん",
+      "さき"
+    ],
+    "Meaning": [
+      "earlier",
+      "ahead",
+      "priority",
+      "future",
+      "destination",
+      "the tip",
+      "before",
+      "previous",
+      "precedence"
+    ],
+    "WordList": [
+      {
+        "Words": "先日",
+        "WordsReading": [
+          "せんじつ"
+        ],
+        "WordsMeaning": [
+          "recently",
+          "the other day"
+        ]
+      },
+      {
+        "Words": "先月",
+        "WordsReading": [
+          "せんげつ"
+        ],
+        "WordsMeaning": [
+          "last month"
+        ]
+      },
+      {
+        "Words": "先々月",
+        "WordsReading": [
+          "せんせんげつ"
+        ],
+        "WordsMeaning": [
+          "month before last"
+        ]
+      },
+      {
+        "Words": "先生",
+        "WordsReading": [
+          "せんせい"
+        ],
+        "WordsMeaning": [
+          "teacher"
+        ]
+      },
+      {
+        "Words": "先々",
+        "WordsReading": [
+          "さきざき"
+        ],
+        "WordsMeaning": [
+          "distant future",
+          "inevitable future",
+          "places one goes to"
+        ]
+      },
+      {
+        "Words": "先方",
+        "WordsReading": [
+          "せんぽう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "率先",
+        "WordsReading": [
+          "そっせん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "先",
+        "WordsReading": [
+          "さき"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "先立つ",
+        "WordsReading": [
+          "さきだつ"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 48,
+    "Kanji": "名",
+    "KanjiImage": "0540d_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "めい",
+      "みょう",
+      "な"
+    ],
+    "Meaning": [
+      "name",
+      "reputation",
+      "noted",
+      "distinguished"
+    ],
+    "WordList": [
+      {
+        "Words": "人名",
+        "WordsReading": [
+          "じんめい"
+        ],
+        "WordsMeaning": [
+          "name of person"
+        ]
+      },
+      {
+        "Words": "名人",
+        "WordsReading": [
+          "めいしん"
+        ],
+        "WordsMeaning": [
+          "master",
+          "expert",
+          "virtuoso"
+        ]
+      },
+      {
+        "Words": "名物",
+        "WordsReading": [
+          "めいぶつ"
+        ],
+        "WordsMeaning": [
+          "noted product"
+        ]
+      },
+      {
+        "Words": "大名",
+        "WordsReading": [
+          "だいみょう"
+        ],
+        "WordsMeaning": [
+          "feudal lord"
+        ]
+      },
+      {
+        "Words": "名前",
+        "WordsReading": [
+          "なまえ"
+        ],
+        "WordsMeaning": [
+          "a name"
+        ]
+      },
+      {
+        "Words": "名誉",
+        "WordsReading": [
+          "めいよ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "氏名",
+        "WordsReading": [
+          "しめい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "有名",
+        "WordsReading": [
+          "ゆうめい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "名字",
+        "WordsReading": [
+          "みょうじ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "本名",
+        "WordsReading": [
+          "ほんみょう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "名",
+        "WordsReading": [
+          "めい"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 49,
+    "Kanji": "年",
+    "KanjiImage": "05e74_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "ねん",
+      "とし"
+    ],
+    "Meaning": [
+      "year",
+      "counter for years"
+    ],
+    "WordList": [
+      {
+        "Words": "生年月日",
+        "WordsReading": [
+          "せいねんがっぴ"
+        ],
+        "WordsMeaning": [
+          "date of birth"
+        ]
+      },
+      {
+        "Words": "五年間",
+        "WordsReading": [
+          "ごねんかん"
+        ],
+        "WordsMeaning": [
+          "for 5 years"
+        ]
+      },
+      {
+        "Words": "年金",
+        "WordsReading": [
+          "ねんきん"
+        ],
+        "WordsMeaning": [
+          "pension",
+          "annuity"
+        ]
+      },
+      {
+        "Words": "三年生",
+        "WordsReading": [
+          "さんねんせい"
+        ],
+        "WordsMeaning": [
+          "third-year student"
+        ]
+      },
+      {
+        "Words": "年より",
+        "WordsReading": [
+          "としより"
+        ],
+        "WordsMeaning": [
+          "old person",
+          "elderly person",
+          "senior citizen"
+        ]
+      },
+      {
+        "Words": "年代",
+        "WordsReading": [
+          "ねんだい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "少年",
+        "WordsReading": [
+          "しょうねん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "豊年",
+        "WordsReading": [
+          "ほうねん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "年",
+        "WordsReading": [
+          "とし"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "年子",
+        "WordsReading": [
+          "としご"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "年寄り",
+        "WordsReading": [
+          "としより"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 50,
+    "Kanji": "毎",
+    "KanjiImage": "06bce_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "まい"
+    ],
+    "Meaning": [
+      "every",
+      "each"
+    ],
+    "WordList": [
+      {
+        "Words": "毎年",
+        "WordsReading": [
+          "まいねん",
+          "まいとし"
+        ],
+        "WordsMeaning": [
+          "every year",
+          "yearly",
+          "annual"
+        ]
+      },
+      {
+        "Words": "毎月",
+        "WordsReading": [
+          "まいげつ",
+          "まいつき"
+        ],
+        "WordsMeaning": [
+          "every month",
+          "monthly"
+        ]
+      },
+      {
+        "Words": "毎週",
+        "WordsReading": [
+          "まいしゅう"
+        ],
+        "WordsMeaning": [
+          "every week",
+          "weekly"
+        ]
+      },
+      {
+        "Words": "毎日",
+        "WordsReading": [
+          "まいにち"
+        ],
+        "WordsMeaning": [
+          "every day",
+          "daily"
+        ]
+      },
+      {
+        "Words": "毎時",
+        "WordsReading": [
+          "まいじ"
+        ],
+        "WordsMeaning": [
+          "every hour",
+          "hourly",
+          "per hour"
+        ]
+      },
+      {
+        "Words": "毎度",
+        "WordsReading": [
+          "まいど"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "毎々",
+        "WordsReading": [
+          "まいまい"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 51,
+    "Kanji": "気",
+    "KanjiImage": "06c17_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "き",
+      "け"
+    ],
+    "Meaning": [
+      "spirit",
+      "soul",
+      "mood",
+      "mind",
+      "air",
+      "atmosphere"
+    ],
+    "WordList": [
+      {
+        "Words": "人気",
+        "WordsReading": [
+          "にんき"
+        ],
+        "WordsMeaning": [
+          "popularity"
+        ]
+      },
+      {
+        "Words": "気分",
+        "WordsReading": [
+          "きぶん"
+        ],
+        "WordsMeaning": [
+          "feeling",
+          "mood"
+        ]
+      },
+      {
+        "Words": "本気",
+        "WordsReading": [
+          "ほんき"
+        ],
+        "WordsMeaning": [
+          "seriousness",
+          "in earnest"
+        ]
+      },
+      {
+        "Words": "気体",
+        "WordsReading": [
+          "きたい"
+        ],
+        "WordsMeaning": [
+          "a gas"
+        ]
+      },
+      {
+        "Words": "電気",
+        "WordsReading": [
+          "でんき"
+        ],
+        "WordsMeaning": [
+          "electricity"
+        ]
+      },
+      {
+        "Words": "気候",
+        "WordsReading": [
+          "きこう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "元気",
+        "WordsReading": [
+          "げんき"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "気配",
+        "WordsReading": [
+          "けはい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "気色ばむ",
+        "WordsReading": [
+          "けしきばむ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "火の気",
+        "WordsReading": [
+          "ひのけ"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 52,
+    "Kanji": "百",
+    "KanjiImage": "0767e_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "ひゃく"
+    ],
+    "Meaning": [
+      "hundred"
+    ],
+    "WordList": [
+      {
+        "Words": "百人",
+        "WordsReading": [
+          "ひゃくにん"
+        ],
+        "WordsMeaning": [
+          "100 people"
+        ]
+      },
+      {
+        "Words": "八百",
+        "WordsReading": [
+          "はっぴゃく"
+        ],
+        "WordsMeaning": [
+          "800"
+        ]
+      },
+      {
+        "Words": "九百",
+        "WordsReading": [
+          "きゅうひゃく"
+        ],
+        "WordsMeaning": [
+          "900"
+        ]
+      },
+      {
+        "Words": "百貨店",
+        "WordsReading": [
+          "ひゃっかてん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "百科全書",
+        "WordsReading": [
+          "ひゃっかぜんしょ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "数百",
+        "WordsReading": [
+          "すうひゃく"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 53,
+    "Kanji": "行",
+    "KanjiImage": "0884c_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "こう",
+      "いく",
+      "ぎょう",
+      "ゆく",
+      "おこなう",
+      "あん"
+    ],
+    "Meaning": [
+      "go",
+      "line",
+      "do",
+      "perform",
+      "carry out",
+      "going",
+      "journey",
+      "conduct",
+      "act",
+      "row",
+      "bank"
+    ],
+    "WordList": [
+      {
+        "Words": "一行",
+        "WordsReading": [
+          "いっこう",
+          "いちぎょう"
+        ],
+        "WordsMeaning": [
+          "party",
+          "retinue",
+          "a line of text"
+        ]
+      },
+      {
+        "Words": "行間",
+        "WordsReading": [
+          "ぎょうかん"
+        ],
+        "WordsMeaning": [
+          "space between lines of text"
+        ]
+      },
+      {
+        "Words": "行き先",
+        "WordsReading": [
+          "ゆきさき",
+          "いきさき"
+        ],
+        "WordsMeaning": [
+          "destination"
+        ]
+      },
+      {
+        "Words": "行進",
+        "WordsReading": [
+          "こうしん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "行為",
+        "WordsReading": [
+          "こうい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "旅行",
+        "WordsReading": [
+          "りょこう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "行列",
+        "WordsReading": [
+          "ぎょうれつ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "行政",
+        "WordsReading": [
+          "ぎょうせい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "修行",
+        "WordsReading": [
+          "しゅぎょう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "行脚",
+        "WordsReading": [
+          "あんぎゃ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "行火",
+        "WordsReading": [
+          "あんか"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "行く",
+        "WordsReading": [
+          "いく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "行く末",
+        "WordsReading": [
+          "ゆくすえ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "行う",
+        "WordsReading": [
+          "おこなう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "行い",
+        "WordsReading": [
+          "おこない"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 54,
+    "Kanji": "西",
+    "KanjiImage": "0897f_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "せい",
+      "にし",
+      "さい"
+    ],
+    "Meaning": [
+      "west",
+      "Spain"
+    ],
+    "WordList": [
+      {
+        "Words": "西方",
+        "WordsReading": [
+          "せいほう"
+        ],
+        "WordsMeaning": [
+          "the westward",
+          "west"
+        ]
+      },
+      {
+        "Words": "東西",
+        "WordsReading": [
+          "とうざい"
+        ],
+        "WordsMeaning": [
+          "east and west"
+        ]
+      },
+      {
+        "Words": "西風",
+        "WordsReading": [
+          "せいふう",
+          "にしかぜ"
+        ],
+        "WordsMeaning": [
+          "westerly wind"
+        ]
+      },
+      {
+        "Words": "西日",
+        "WordsReading": [
+          "にしび"
+        ],
+        "WordsMeaning": [
+          "the afternoon sun"
+        ]
+      },
+      {
+        "Words": "西ヨーロッパ",
+        "WordsReading": [
+          "にしよーろっぱ"
+        ],
+        "WordsMeaning": [
+          "Western Europe"
+        ]
+      },
+      {
+        "Words": "西暦",
+        "WordsReading": [
+          "せいれき"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "西部",
+        "WordsReading": [
+          "せいぶ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "北西",
+        "WordsReading": [
+          "ほくせい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "西国",
+        "WordsReading": [
+          "さいごく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "西",
+        "WordsReading": [
+          "にし"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 55,
+    "Kanji": "何",
+    "KanjiImage": "04f55_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "か",
+      "なに",
+      "なん"
+    ],
+    "Meaning": [
+      "what",
+      "which",
+      "how many"
+    ],
+    "WordList": [
+      {
+        "Words": "何事",
+        "WordsReading": [
+          "なにごと"
+        ],
+        "WordsMeaning": [
+          "what",
+          "whatever"
+        ]
+      },
+      {
+        "Words": "何曜日",
+        "WordsReading": [
+          "なんようび"
+        ],
+        "WordsMeaning": [
+          "what day of the week"
+        ]
+      },
+      {
+        "Words": "何日",
+        "WordsReading": [
+          "なんにち"
+        ],
+        "WordsMeaning": [
+          "how many days",
+          "what day of the month"
+        ]
+      },
+      {
+        "Words": "何時",
+        "WordsReading": [
+          "なんじ"
+        ],
+        "WordsMeaning": [
+          "what time"
+        ]
+      },
+      {
+        "Words": "何時間",
+        "WordsReading": [
+          "なんじかん"
+        ],
+        "WordsMeaning": [
+          "how many hours"
+        ]
+      },
+      {
+        "Words": "幾何学",
+        "WordsReading": [
+          "きかがく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "何",
+        "WordsReading": [
+          "なに"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "何者",
+        "WordsReading": [
+          "なにもの"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "何本",
+        "WordsReading": [
+          "なんほん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "何十",
+        "WordsReading": [
+          "なにじゅっ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "何点",
+        "WordsReading": [
+          "なんてん"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 56,
+    "Kanji": "来",
+    "KanjiImage": "06765_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "らい",
+      "くる",
+      "きたる",
+      "きたす"
+    ],
+    "Meaning": [
+      "come",
+      "bring about",
+      "due",
+      "next",
+      "cause",
+      "become"
+    ],
+    "WordList": [
+      {
+        "Words": "来年",
+        "WordsReading": [
+          "らいねん"
+        ],
+        "WordsMeaning": [
+          "next year"
+        ]
+      },
+      {
+        "Words": "来月",
+        "WordsReading": [
+          "らいげつ"
+        ],
+        "WordsMeaning": [
+          "next month"
+        ]
+      },
+      {
+        "Words": "来日",
+        "WordsReading": [
+          "らいにち"
+        ],
+        "WordsMeaning": [
+          "come to Japan"
+        ]
+      },
+      {
+        "Words": "本来",
+        "WordsReading": [
+          "ほんらい"
+        ],
+        "WordsMeaning": [
+          "originally",
+          "primarily"
+        ]
+      },
+      {
+        "Words": "以来",
+        "WordsReading": [
+          "いらい"
+        ],
+        "WordsMeaning": [
+          "since"
+        ]
+      },
+      {
+        "Words": "来歴",
+        "WordsReading": [
+          "らいれき"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "往来",
+        "WordsReading": [
+          "おうらい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "来る",
+        "WordsReading": [
+          "くる"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "出来心",
+        "WordsReading": [
+          "できごころ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "来る○日",
+        "WordsReading": [
+          "くるまるひ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "来す",
+        "WordsReading": [
+          "きたす"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 57,
+    "Kanji": "男",
+    "KanjiImage": "07537_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "だん",
+      "なん",
+      "おとこ"
+    ],
+    "Meaning": [
+      "man",
+      "human",
+      "male"
+    ],
+    "WordList": [
+      {
+        "Words": "男性",
+        "WordsReading": [
+          "だんせい"
+        ],
+        "WordsMeaning": [
+          "man",
+          "masculine gender"
+        ]
+      },
+      {
+        "Words": "長男",
+        "WordsReading": [
+          "ちょうなん"
+        ],
+        "WordsMeaning": [
+          "eldest son"
+        ]
+      },
+      {
+        "Words": "次男",
+        "WordsReading": [
+          "じなん"
+        ],
+        "WordsMeaning": [
+          "second son"
+        ]
+      },
+      {
+        "Words": "山男",
+        "WordsReading": [
+          "やまおとこ"
+        ],
+        "WordsMeaning": [
+          "alpinist",
+          "giant",
+          "woodsman",
+          "mountaineer",
+          "mountain dweller"
+        ]
+      },
+      {
+        "Words": "男の人",
+        "WordsReading": [
+          "おとこのひと"
+        ],
+        "WordsMeaning": [
+          "man"
+        ]
+      },
+      {
+        "Words": "男子",
+        "WordsReading": [
+          "だんし"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "男女",
+        "WordsReading": [
+          "だんじょ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "美男",
+        "WordsReading": [
+          "びなん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "善男善女",
+        "WordsReading": [
+          "ぜんなんぜんにょ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "男",
+        "WordsReading": [
+          "おとこ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "男らしい",
+        "WordsReading": [
+          "おとこらしい"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 58,
+    "Kanji": "見",
+    "KanjiImage": "0898b_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "けん",
+      "みる",
+      "みえる",
+      "みせる"
+    ],
+    "Meaning": [
+      "see",
+      "be visible",
+      "show",
+      "hopes",
+      "chances",
+      "idea",
+      "opinion",
+      "look at",
+      "visible"
+    ],
+    "WordList": [
+      {
+        "Words": "一見",
+        "WordsReading": [
+          "いっけん"
+        ],
+        "WordsMeaning": [
+          "quick glance"
+        ]
+      },
+      {
+        "Words": "先見",
+        "WordsReading": [
+          "せんけん"
+        ],
+        "WordsMeaning": [
+          "foresight"
+        ]
+      },
+      {
+        "Words": "見本",
+        "WordsReading": [
+          "みほん"
+        ],
+        "WordsMeaning": [
+          "sample of merchandise"
+        ]
+      },
+      {
+        "Words": "見出し",
+        "WordsReading": [
+          "みだし"
+        ],
+        "WordsMeaning": [
+          "heading",
+          "headline"
+        ]
+      },
+      {
+        "Words": "見分ける",
+        "WordsReading": [
+          "みわける"
+        ],
+        "WordsMeaning": [
+          "tell apart",
+          "recognize"
+        ]
+      },
+      {
+        "Words": "見学",
+        "WordsReading": [
+          "けんがく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "見地",
+        "WordsReading": [
+          "けんち"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "意見",
+        "WordsReading": [
+          "いけん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "見る",
+        "WordsReading": [
+          "みる"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "下見",
+        "WordsReading": [
+          "したみ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "見える",
+        "WordsReading": [
+          "みえる"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "見せる",
+        "WordsReading": [
+          "みせる"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "顔見せ",
+        "WordsReading": [
+          "かおみせ"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 59,
+    "Kanji": "車",
+    "KanjiImage": "08eca_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "しゃ",
+      "くるま"
+    ],
+    "Meaning": [
+      "vehicle",
+      "wheel",
+      "car"
+    ],
+    "WordList": [
+      {
+        "Words": "電車",
+        "WordsReading": [
+          "でんしゃ"
+        ],
+        "WordsMeaning": [
+          "electric train"
+        ]
+      },
+      {
+        "Words": "人力車",
+        "WordsReading": [
+          "じんりきしゃ"
+        ],
+        "WordsMeaning": [
+          "rickshaw"
+        ]
+      },
+      {
+        "Words": "発車",
+        "WordsReading": [
+          "はっしゃ"
+        ],
+        "WordsMeaning": [
+          "departure"
+        ]
+      },
+      {
+        "Words": "下車",
+        "WordsReading": [
+          "げしゃ"
+        ],
+        "WordsMeaning": [
+          "get off a train"
+        ]
+      },
+      {
+        "Words": "水車",
+        "WordsReading": [
+          "すいしゃ"
+        ],
+        "WordsMeaning": [
+          "waterwheel"
+        ]
+      },
+      {
+        "Words": "車輪",
+        "WordsReading": [
+          "しゃりん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "車庫",
+        "WordsReading": [
+          "しゃこ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "車",
+        "WordsReading": [
+          "くるま"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "歯車",
+        "WordsReading": [
+          "はぐるま"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 60,
+    "Kanji": "国",
+    "KanjiImage": "056fd_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "くに",
+      "こく"
+    ],
+    "Meaning": [
+      "country"
+    ],
+    "WordList": [
+      {
+        "Words": "大国",
+        "WordsReading": [
+          "たいこく"
+        ],
+        "WordsMeaning": [
+          "large country",
+          "great country",
+          "major power"
+        ]
+      },
+      {
+        "Words": "万国",
+        "WordsReading": [
+          "ばんこく"
+        ],
+        "WordsMeaning": [
+          "all countries",
+          "world"
+        ]
+      },
+      {
+        "Words": "六か国",
+        "WordsReading": [
+          "ろっかこく"
+        ],
+        "WordsMeaning": [
+          "6 countries"
+        ]
+      },
+      {
+        "Words": "四国",
+        "WordsReading": [
+          "しこく"
+        ],
+        "WordsMeaning": [
+          "Shikoku"
+        ]
+      },
+      {
+        "Words": "中国",
+        "WordsReading": [
+          "ちゅうごく"
+        ],
+        "WordsMeaning": [
+          "China",
+          "Chugoku"
+        ]
+      },
+      {
+        "Words": "国際",
+        "WordsReading": [
+          "こくさい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "国家",
+        "WordsReading": [
+          "こっか"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "外国",
+        "WordsReading": [
+          "がいこく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "国",
+        "WordsReading": [
+          "くに"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "島国",
+        "WordsReading": [
+          "しまぐに"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 61,
+    "Kanji": "学",
+    "KanjiImage": "05b66_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "がく",
+      "まなぶ"
+    ],
+    "Meaning": [
+      "science",
+      "study",
+      "learn",
+      "learning"
+    ],
+    "WordList": [
+      {
+        "Words": "大学",
+        "WordsReading": [
+          "だいがく"
+        ],
+        "WordsMeaning": [
+          "university",
+          "college"
+        ]
+      },
+      {
+        "Words": "学部",
+        "WordsReading": [
+          "がくぶ"
+        ],
+        "WordsMeaning": [
+          "academic department",
+          "faculty"
+        ]
+      },
+      {
+        "Words": "入学",
+        "WordsReading": [
+          "にゅうがく"
+        ],
+        "WordsMeaning": [
+          "admission into a school"
+        ]
+      },
+      {
+        "Words": "学生",
+        "WordsReading": [
+          "がくせい"
+        ],
+        "WordsMeaning": [
+          "student"
+        ]
+      },
+      {
+        "Words": "語学",
+        "WordsReading": [
+          "ごがく"
+        ],
+        "WordsMeaning": [
+          "linguistics"
+        ]
+      },
+      {
+        "Words": "学習",
+        "WordsReading": [
+          "がくしゅう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "科学",
+        "WordsReading": [
+          "かがく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "学ぶ",
+        "WordsReading": [
+          "まなぶ"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 62,
+    "Kanji": "東",
+    "KanjiImage": "06771_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "とう",
+      "ひがし"
+    ],
+    "Meaning": [
+      "east"
+    ],
+    "WordList": [
+      {
+        "Words": "東方",
+        "WordsReading": [
+          "とうほう"
+        ],
+        "WordsMeaning": [
+          "the eastward",
+          "east"
+        ]
+      },
+      {
+        "Words": "中東",
+        "WordsReading": [
+          "ちゅうとう"
+        ],
+        "WordsMeaning": [
+          "Middle East"
+        ]
+      },
+      {
+        "Words": "東大",
+        "WordsReading": [
+          "とうだい"
+        ],
+        "WordsMeaning": [
+          "Tokyo University"
+        ]
+      },
+      {
+        "Words": "東アジア",
+        "WordsReading": [
+          "ひがしあじあ"
+        ],
+        "WordsMeaning": [
+          "East Asia"
+        ]
+      },
+      {
+        "Words": "東西",
+        "WordsReading": [
+          "とうざい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "東国",
+        "WordsReading": [
+          "とうごく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "以東",
+        "WordsReading": [
+          "いとう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "東",
+        "WordsReading": [
+          "ひがし"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "東側",
+        "WordsReading": [
+          "ひがしがわ"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 63,
+    "Kanji": "金",
+    "KanjiImage": "091d1_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "きん",
+      "こん",
+      "かね",
+      "かな"
+    ],
+    "Meaning": [
+      "gold",
+      "metal",
+      "money"
+    ],
+    "WordList": [
+      {
+        "Words": "金曜日",
+        "WordsReading": [
+          "きんようび"
+        ],
+        "WordsMeaning": [
+          "Friday"
+        ]
+      },
+      {
+        "Words": "金メダル",
+        "WordsReading": [
+          "きんめだる"
+        ],
+        "WordsMeaning": [
+          "gold medal"
+        ]
+      },
+      {
+        "Words": "金ぱく(金箔)",
+        "WordsReading": [
+          "きんぱく"
+        ],
+        "WordsMeaning": [
+          "gold leaf",
+          "gold foil"
+        ]
+      },
+      {
+        "Words": "金儲け",
+        "WordsReading": [
+          "かねもうけ"
+        ],
+        "WordsMeaning": [
+          "making money"
+        ]
+      },
+      {
+        "Words": "金属",
+        "WordsReading": [
+          "きんぞく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "金銭",
+        "WordsReading": [
+          "きんせん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "純金",
+        "WordsReading": [
+          "じゅんきん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "金色",
+        "WordsReading": [
+          "こんじき"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "金剛力",
+        "WordsReading": [
+          "こんごうりき"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "黄金",
+        "WordsReading": [
+          "おうごん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "金",
+        "WordsReading": [
+          "きん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "金持ち",
+        "WordsReading": [
+          "かねもち"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "針金",
+        "WordsReading": [
+          "はりがね"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "金物",
+        "WordsReading": [
+          "かなもの"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "金具",
+        "WordsReading": [
+          "かなぐ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "金縛り",
+        "WordsReading": [
+          "かなしばり"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 64,
+    "Kanji": "長",
+    "KanjiImage": "09577_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "ちょう",
+      "ながい"
+    ],
+    "Meaning": [
+      "long",
+      "chief",
+      "head",
+      "leader",
+      "superior",
+      "senior"
+    ],
+    "WordList": [
+      {
+        "Words": "部長",
+        "WordsReading": [
+          "ぶちょう"
+        ],
+        "WordsMeaning": [
+          "department head",
+          "director"
+        ]
+      },
+      {
+        "Words": "身長",
+        "WordsReading": [
+          "しんちょう"
+        ],
+        "WordsMeaning": [
+          "person's height"
+        ]
+      },
+      {
+        "Words": "長時間",
+        "WordsReading": [
+          "ちょうじかん"
+        ],
+        "WordsMeaning": [
+          "long time",
+          "many hours"
+        ]
+      },
+      {
+        "Words": "長年",
+        "WordsReading": [
+          "ながねん"
+        ],
+        "WordsMeaning": [
+          "many years"
+        ]
+      },
+      {
+        "Words": "長い間",
+        "WordsReading": [
+          "ながいあいだ"
+        ],
+        "WordsMeaning": [
+          "for a long time"
+        ]
+      },
+      {
+        "Words": "長女",
+        "WordsReading": [
+          "ちょうじょ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "長所",
+        "WordsReading": [
+          "ちょうしょ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "成長",
+        "WordsReading": [
+          "せいちょう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "長い",
+        "WordsReading": [
+          "ながい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "長さ",
+        "WordsReading": [
+          "ながさ"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 65,
+    "Kanji": "雨",
+    "KanjiImage": "096e8_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "う",
+      "あめ",
+      "あま"
+    ],
+    "Meaning": [
+      "rain"
+    ],
+    "WordList": [
+      {
+        "Words": "風雨",
+        "WordsReading": [
+          "ふうう"
+        ],
+        "WordsMeaning": [
+          "wind and rain"
+        ]
+      },
+      {
+        "Words": "大雨",
+        "WordsReading": [
+          "おおあめ"
+        ],
+        "WordsMeaning": [
+          "heavy rain",
+          "downpour"
+        ]
+      },
+      {
+        "Words": "小雨",
+        "WordsReading": [
+          "こさめ"
+        ],
+        "WordsMeaning": [
+          "light rain",
+          "fine rain"
+        ]
+      },
+      {
+        "Words": "にわか雨",
+        "WordsReading": [
+          "にわかあめ"
+        ],
+        "WordsMeaning": [
+          "sudden shower"
+        ]
+      },
+      {
+        "Words": "雨水",
+        "WordsReading": [
+          "あまみず"
+        ],
+        "WordsMeaning": [
+          "rainwater"
+        ]
+      },
+      {
+        "Words": "雨上がり",
+        "WordsReading": [
+          "あめあがり"
+        ],
+        "WordsMeaning": [
+          "after the rain"
+        ]
+      },
+      {
+        "Words": "雨量",
+        "WordsReading": [
+          "うりょう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "降雨",
+        "WordsReading": [
+          "こうう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "梅雨",
+        "WordsReading": [
+          "つゆ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "雨",
+        "WordsReading": [
+          "あめ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "雨雲",
+        "WordsReading": [
+          "あまぐも"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "雨戸",
+        "WordsReading": [
+          "あまど"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "雨具",
+        "WordsReading": [
+          "あまぐ"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 66,
+    "Kanji": "前",
+    "KanjiImage": "0524d_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "まえ",
+      "ぜん"
+    ],
+    "Meaning": [
+      "in front",
+      "before",
+      "earlier"
+    ],
+    "WordList": [
+      {
+        "Words": "以前",
+        "WordsReading": [
+          "いぜん"
+        ],
+        "WordsMeaning": [
+          "ago",
+          "formerly",
+          "previously"
+        ]
+      },
+      {
+        "Words": "前もって",
+        "WordsReading": [
+          "まえもって"
+        ],
+        "WordsMeaning": [
+          "beforehand",
+          "in advance"
+        ]
+      },
+      {
+        "Words": "人前",
+        "WordsReading": [
+          "ひとまえ"
+        ],
+        "WordsMeaning": [
+          "before others",
+          "in public"
+        ]
+      },
+      {
+        "Words": "分け前",
+        "WordsReading": [
+          "わけまえ"
+        ],
+        "WordsMeaning": [
+          "one's share"
+        ]
+      },
+      {
+        "Words": "二人前",
+        "WordsReading": [
+          "ににんまえ",
+          "ふたりまえ"
+        ],
+        "WordsMeaning": [
+          "enough for 2 people"
+        ]
+      },
+      {
+        "Words": "前後",
+        "WordsReading": [
+          "ぜんご"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "空前",
+        "WordsReading": [
+          "くうぜん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "前",
+        "WordsReading": [
+          "まえ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "前向き",
+        "WordsReading": [
+          "まえむき"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "名前",
+        "WordsReading": [
+          "なまえ"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 67,
+    "Kanji": "南",
+    "KanjiImage": "05357_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "なん",
+      "みなみ",
+      "な"
+    ],
+    "Meaning": [
+      "south"
+    ],
+    "WordList": [
+      {
+        "Words": "西南",
+        "WordsReading": [
+          "せいなん"
+        ],
+        "WordsMeaning": [
+          "southwest"
+        ]
+      },
+      {
+        "Words": "東南アジア",
+        "WordsReading": [
+          "とうなんあじあ"
+        ],
+        "WordsMeaning": [
+          "Southeast Asia"
+        ]
+      },
+      {
+        "Words": "南北",
+        "WordsReading": [
+          "なんぼく"
+        ],
+        "WordsMeaning": [
+          "south and north",
+          "north-south"
+        ]
+      },
+      {
+        "Words": "南アルプス",
+        "WordsReading": [
+          "みなみあるぷす"
+        ],
+        "WordsMeaning": [
+          "Southern Alps"
+        ]
+      },
+      {
+        "Words": "南口",
+        "WordsReading": [
+          "みなみぐち"
+        ],
+        "WordsMeaning": [
+          "Southern entrance",
+          "Southern exit"
+        ]
+      },
+      {
+        "Words": "南端",
+        "WordsReading": [
+          "なんたん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "指南",
+        "WordsReading": [
+          "しなん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "南無",
+        "WordsReading": [
+          "なむ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "南",
+        "WordsReading": [
+          "みなみ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "南向き",
+        "WordsReading": [
+          "みなみむき"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 68,
+    "Kanji": "後",
+    "KanjiImage": "05f8c_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "うしろ",
+      "ご",
+      "あと",
+      "こう",
+      "のち",
+      "おくれる"
+    ],
+    "Meaning": [
+      "after",
+      "later",
+      "behind",
+      "afterward",
+      "subsequent",
+      "back",
+      "retro",
+      "be late",
+      "lag behind"
+    ],
+    "WordList": [
+      {
+        "Words": "以後",
+        "WordsReading": [
+          "いご"
+        ],
+        "WordsMeaning": [
+          "hereafter",
+          "since then"
+        ]
+      },
+      {
+        "Words": "前後",
+        "WordsReading": [
+          "ぜんご"
+        ],
+        "WordsMeaning": [
+          "approximately",
+          "front and rear"
+        ]
+      },
+      {
+        "Words": "明後日",
+        "WordsReading": [
+          "みょうごにち",
+          "あさって"
+        ],
+        "WordsMeaning": [
+          "day after tomorrow"
+        ]
+      },
+      {
+        "Words": "その後",
+        "WordsReading": [
+          "そのご"
+        ],
+        "WordsMeaning": [
+          "thereafter",
+          "later"
+        ]
+      },
+      {
+        "Words": "後に",
+        "WordsReading": [
+          "のちに"
+        ],
+        "WordsMeaning": [
+          "later on",
+          "subsequently",
+          "by and by",
+          "after a while"
+        ]
+      },
+      {
+        "Words": "後刻",
+        "WordsReading": [
+          "ごこく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "午後",
+        "WordsReading": [
+          "ごご"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "後続",
+        "WordsReading": [
+          "こうぞく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "後悔",
+        "WordsReading": [
+          "こうかい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "後輩",
+        "WordsReading": [
+          "こうはい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "後",
+        "WordsReading": [
+          "あと"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "後添い",
+        "WordsReading": [
+          "のちぞい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "後の世",
+        "WordsReading": [
+          "あとのよ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "後ろ",
+        "WordsReading": [
+          "うしろ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "後ろめたい",
+        "WordsReading": [
+          "うしろめたい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "後味",
+        "WordsReading": [
+          "あとあじ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "後回し",
+        "WordsReading": [
+          "あとまわし"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "後れる",
+        "WordsReading": [
+          "おくれる"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "後れ毛",
+        "WordsReading": [
+          "おくれげ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "気後れ",
+        "WordsReading": [
+          "きおくれ"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 69,
+    "Kanji": "食",
+    "KanjiImage": "098df_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "しょく",
+      "たべる",
+      "じき",
+      "くう",
+      "くらう"
+    ],
+    "Meaning": [
+      "eat",
+      "food",
+      "eating"
+    ],
+    "WordList": [
+      {
+        "Words": "食事",
+        "WordsReading": [
+          "しょくじ"
+        ],
+        "WordsMeaning": [
+          "meal",
+          "dinner"
+        ]
+      },
+      {
+        "Words": "食料品",
+        "WordsReading": [
+          "しょくりょうひん"
+        ],
+        "WordsMeaning": [
+          "food",
+          "foodstuffs"
+        ]
+      },
+      {
+        "Words": "和食",
+        "WordsReading": [
+          "わしょく"
+        ],
+        "WordsMeaning": [
+          "Japanese food"
+        ]
+      },
+      {
+        "Words": "洋食",
+        "WordsReading": [
+          "ようしょく"
+        ],
+        "WordsMeaning": [
+          "western food"
+        ]
+      },
+      {
+        "Words": "夕食",
+        "WordsReading": [
+          "ゆうしょく"
+        ],
+        "WordsMeaning": [
+          "evening meal",
+          "supper"
+        ]
+      },
+      {
+        "Words": "食べ物",
+        "WordsReading": [
+          "たべもの"
+        ],
+        "WordsMeaning": [
+          "food"
+        ]
+      },
+      {
+        "Words": "食料",
+        "WordsReading": [
+          "しょくりょう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "会食",
+        "WordsReading": [
+          "かいしょく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "断食",
+        "WordsReading": [
+          "だんじき"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "食う",
+        "WordsReading": [
+          "くう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "食い物",
+        "WordsReading": [
+          "くいもの"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "食らう",
+        "WordsReading": [
+          "くらう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "食べる",
+        "WordsReading": [
+          "たべる"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 70,
+    "Kanji": "時",
+    "KanjiImage": "06642_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "じ",
+      "とき"
+    ],
+    "Meaning": [
+      "time",
+      "hour"
+    ],
+    "WordList": [
+      {
+        "Words": "四時二十分",
+        "WordsReading": [
+          "よじにじっぷん"
+        ],
+        "WordsMeaning": [
+          "4:20"
+        ]
+      },
+      {
+        "Words": "一時",
+        "WordsReading": [
+          "いちじ",
+          "ひととき",
+          "いっとき"
+        ],
+        "WordsMeaning": [
+          "for a time",
+          "1 o'clock",
+          "a while",
+          "moment"
+        ]
+      },
+      {
+        "Words": "時々",
+        "WordsReading": [
+          "ときどき"
+        ],
+        "WordsMeaning": [
+          "sometimes"
+        ]
+      },
+      {
+        "Words": "日時",
+        "WordsReading": [
+          "にちじ"
+        ],
+        "WordsMeaning": [
+          "time",
+          "date",
+          "day and hour"
+        ]
+      },
+      {
+        "Words": "時間",
+        "WordsReading": [
+          "じかん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "時候",
+        "WordsReading": [
+          "じこう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "当時",
+        "WordsReading": [
+          "とうじ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "時",
+        "WordsReading": [
+          "とき"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "時めく",
+        "WordsReading": [
+          "ときめく"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 71,
+    "Kanji": "書",
+    "KanjiImage": "066f8_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "かく",
+      "しょ"
+    ],
+    "Meaning": [
+      "write"
+    ],
+    "WordList": [
+      {
+        "Words": "書物",
+        "WordsReading": [
+          "しょもつ"
+        ],
+        "WordsMeaning": [
+          "book"
+        ]
+      },
+      {
+        "Words": "文書",
+        "WordsReading": [
+          "ぶんしょ"
+        ],
+        "WordsMeaning": [
+          "in writing",
+          "document"
+        ]
+      },
+      {
+        "Words": "書名",
+        "WordsReading": [
+          "しょめい"
+        ],
+        "WordsMeaning": [
+          "book title"
+        ]
+      },
+      {
+        "Words": "前書き",
+        "WordsReading": [
+          "まえがき"
+        ],
+        "WordsMeaning": [
+          "preface",
+          "foreword"
+        ]
+      },
+      {
+        "Words": "書き取り",
+        "WordsReading": [
+          "かきとり"
+        ],
+        "WordsMeaning": [
+          "dictation"
+        ]
+      },
+      {
+        "Words": "書画",
+        "WordsReading": [
+          "しょが"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "書籍",
+        "WordsReading": [
+          "しょせき"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "読書",
+        "WordsReading": [
+          "どくしょ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "書く",
+        "WordsReading": [
+          "かく"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 72,
+    "Kanji": "校",
+    "KanjiImage": "06821_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "こう"
+    ],
+    "Meaning": [
+      "school",
+      "exam",
+      "printing",
+      "proof",
+      "correction"
+    ],
+    "WordList": [
+      {
+        "Words": "校歌",
+        "WordsReading": [
+          "こうか"
+        ],
+        "WordsMeaning": [
+          "school song"
+        ]
+      },
+      {
+        "Words": "学校",
+        "WordsReading": [
+          "がっこう"
+        ],
+        "WordsMeaning": [
+          "school"
+        ]
+      },
+      {
+        "Words": "小学校",
+        "WordsReading": [
+          "しょうがっこう"
+        ],
+        "WordsMeaning": [
+          "elementary school"
+        ]
+      },
+      {
+        "Words": "中学校",
+        "WordsReading": [
+          "ちゅうがっこう"
+        ],
+        "WordsMeaning": [
+          "junior high school"
+        ]
+      },
+      {
+        "Words": "母校",
+        "WordsReading": [
+          "ぼこう"
+        ],
+        "WordsMeaning": [
+          "alma mater"
+        ]
+      },
+      {
+        "Words": "校長",
+        "WordsReading": [
+          "校長"
+        ],
+        "WordsMeaning": [
+          "principal",
+          "headmaster"
+        ]
+      },
+      {
+        "Words": "校閲",
+        "WordsReading": [
+          "こうえつ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "将校",
+        "WordsReading": [
+          "しょうこう"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 73,
+    "Kanji": "高",
+    "KanjiImage": "09ad8_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "こう",
+      "たかい",
+      "たか",
+      "たかめる",
+      "たかまる"
+    ],
+    "Meaning": [
+      "high",
+      "expensive",
+      "amount",
+      "quantity",
+      "rise",
+      "raise",
+      "tall"
+    ],
+    "WordList": [
+      {
+        "Words": "高原",
+        "WordsReading": [
+          "こうげん"
+        ],
+        "WordsMeaning": [
+          "plateau",
+          "heights",
+          "tableland"
+        ]
+      },
+      {
+        "Words": "高校",
+        "WordsReading": [
+          "こうこう"
+        ],
+        "WordsMeaning": [
+          "senior high school"
+        ]
+      },
+      {
+        "Words": "名高い",
+        "WordsReading": [
+          "なだかい"
+        ],
+        "WordsMeaning": [
+          "renowned",
+          "famous"
+        ]
+      },
+      {
+        "Words": "高低",
+        "WordsReading": [
+          "こうてい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "高級",
+        "WordsReading": [
+          "こうきゅう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "最高",
+        "WordsReading": [
+          "さいこう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "高い",
+        "WordsReading": [
+          "たかい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "高台",
+        "WordsReading": [
+          "たかだい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "高ぶる",
+        "WordsReading": [
+          "たかぶる"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "高",
+        "WordsReading": [
+          "たか"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "売上高",
+        "WordsReading": [
+          "うりあげだか"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "高まる",
+        "WordsReading": [
+          "たかまる"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "高まり",
+        "WordsReading": [
+          "たかまり"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "高める",
+        "WordsReading": [
+          "たかめる"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 74,
+    "Kanji": "間",
+    "KanjiImage": "09593_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "あいだ",
+      "かん",
+      "けん",
+      "ま"
+    ],
+    "Meaning": [
+      "interval",
+      "a room",
+      "space"
+    ],
+    "WordList": [
+      {
+        "Words": "時間",
+        "WordsReading": [
+          "じかん"
+        ],
+        "WordsMeaning": [
+          "time",
+          "hour"
+        ]
+      },
+      {
+        "Words": "中間",
+        "WordsReading": [
+          "ちゅうかん"
+        ],
+        "WordsMeaning": [
+          "middle",
+          "intermediate"
+        ]
+      },
+      {
+        "Words": "人間",
+        "WordsReading": [
+          "にんげん"
+        ],
+        "WordsMeaning": [
+          "human being"
+        ]
+      },
+      {
+        "Words": "間もなく",
+        "WordsReading": [
+          "まもなく"
+        ],
+        "WordsMeaning": [
+          "presently",
+          "in a little while",
+          "soon"
+        ]
+      },
+      {
+        "Words": "間隔",
+        "WordsReading": [
+          "かんかく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "世間",
+        "WordsReading": [
+          "せけん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "間",
+        "WordsReading": [
+          "あいだ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "間柄",
+        "WordsReading": [
+          "あいだがら"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "間違う",
+        "WordsReading": [
+          "まちがう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "客間",
+        "WordsReading": [
+          "きゃくま"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 75,
+    "Kanji": "話",
+    "KanjiImage": "08a71_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "わ",
+      "はなし",
+      "はなす"
+    ],
+    "Meaning": [
+      "conversation",
+      "story",
+      "speak",
+      "tale",
+      "talk"
+    ],
+    "WordList": [
+      {
+        "Words": "会話",
+        "WordsReading": [
+          "かいわ"
+        ],
+        "WordsMeaning": [
+          "conversation"
+        ]
+      },
+      {
+        "Words": "電話",
+        "WordsReading": [
+          "でんわ"
+        ],
+        "WordsMeaning": [
+          "telephone"
+        ]
+      },
+      {
+        "Words": "立ち話",
+        "WordsReading": [
+          "たちばなし"
+        ],
+        "WordsMeaning": [
+          "chat while standing"
+        ]
+      },
+      {
+        "Words": "話し手",
+        "WordsReading": [
+          "はなして"
+        ],
+        "WordsMeaning": [
+          "speaker"
+        ]
+      },
+      {
+        "Words": "話し合う",
+        "WordsReading": [
+          "はなしあう"
+        ],
+        "WordsMeaning": [
+          "talk over",
+          "discuss"
+        ]
+      },
+      {
+        "Words": "話題",
+        "WordsReading": [
+          "わだい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "童話",
+        "WordsReading": [
+          "どうわ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "話す",
+        "WordsReading": [
+          "はなす"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "話し合い",
+        "WordsReading": [
+          "はなしあい"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "話",
+        "WordsReading": [
+          "はなし"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "昔話",
+        "WordsReading": [
+          "むかしばなし"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 76,
+    "Kanji": "電",
+    "KanjiImage": "096fb_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "でん"
+    ],
+    "Meaning": [
+      "electricity"
+    ],
+    "WordList": [
+      {
+        "Words": "電力",
+        "WordsReading": [
+          "でんりょく"
+        ],
+        "WordsMeaning": [
+          "electrical power",
+          "electrical energy"
+        ]
+      },
+      {
+        "Words": "電子",
+        "WordsReading": [
+          "でんし"
+        ],
+        "WordsMeaning": [
+          "electron"
+        ]
+      },
+      {
+        "Words": "発電",
+        "WordsReading": [
+          "はつでん"
+        ],
+        "WordsMeaning": [
+          "generation of electricity"
+        ]
+      },
+      {
+        "Words": "外電",
+        "WordsReading": [
+          "がいでん"
+        ],
+        "WordsMeaning": [
+          "telegram from abroad"
+        ]
+      },
+      {
+        "Words": "電気",
+        "WordsReading": [
+          "でんき"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "電報",
+        "WordsReading": [
+          "でんぽう"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 77,
+    "Kanji": "聞",
+    "KanjiImage": "0805e_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "ぶん",
+      "もん",
+      "きく",
+      "きこえる"
+    ],
+    "Meaning": [
+      "hear",
+      "heed",
+      "ask",
+      "be audible",
+      "listen"
+    ],
+    "WordList": [
+      {
+        "Words": "見聞",
+        "WordsReading": [
+          "けんぶん"
+        ],
+        "WordsMeaning": [
+          "information",
+          "observation",
+          "experience"
+        ]
+      },
+      {
+        "Words": "風聞",
+        "WordsReading": [
+          "ふうぶん"
+        ],
+        "WordsMeaning": [
+          "hearsay",
+          "rumor"
+        ]
+      },
+      {
+        "Words": "聞き手",
+        "WordsReading": [
+          "ききて"
+        ],
+        "WordsMeaning": [
+          "listener"
+        ]
+      },
+      {
+        "Words": "聞き入れる",
+        "WordsReading": [
+          "ききいれる"
+        ],
+        "WordsMeaning": [
+          "accede to",
+          "comply with"
+        ]
+      },
+      {
+        "Words": "新聞",
+        "WordsReading": [
+          "しんぶん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "聴聞",
+        "WordsReading": [
+          "ちょうもん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "前代未聞",
+        "WordsReading": [
+          "ぜんだいみもん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "聞く",
+        "WordsReading": [
+          "きく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "人聞き",
+        "WordsReading": [
+          "ひとぎき"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "聞こえる",
+        "WordsReading": [
+          "きこえる"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "聞こえ",
+        "WordsReading": [
+          "きこえ"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 78,
+    "Kanji": "語",
+    "KanjiImage": "08a9e_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "ご",
+      "かたる",
+      "かたらう"
+    ],
+    "Meaning": [
+      "word",
+      "talk",
+      "relate",
+      "converse",
+      "speech",
+      "language"
+    ],
+    "WordList": [
+      {
+        "Words": "日本語",
+        "WordsReading": [
+          "にほんご"
+        ],
+        "WordsMeaning": [
+          "Japanese language"
+        ]
+      },
+      {
+        "Words": "国語",
+        "WordsReading": [
+          "こくご"
+        ],
+        "WordsMeaning": [
+          "national language",
+          "Japanese language"
+        ]
+      },
+      {
+        "Words": "言語",
+        "WordsReading": [
+          "げんご"
+        ],
+        "WordsMeaning": [
+          "speech",
+          "language"
+        ]
+      },
+      {
+        "Words": "一語一語",
+        "WordsReading": [
+          "いちごいちご"
+        ],
+        "WordsMeaning": [
+          "word for word",
+          "verbatim"
+        ]
+      },
+      {
+        "Words": "語り手",
+        "WordsReading": [
+          "かたりて"
+        ],
+        "WordsMeaning": [
+          "narrator",
+          "storyteller"
+        ]
+      },
+      {
+        "Words": "語学",
+        "WordsReading": [
+          "ごがく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "新語",
+        "WordsReading": [
+          "しんご"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "語る",
+        "WordsReading": [
+          "かたる"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "物語",
+        "WordsReading": [
+          "ものがたり"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "語らう",
+        "WordsReading": [
+          "かたらう"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "語らい",
+        "WordsReading": [
+          "かたらい"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  },
+  {
+    "Index": 79,
+    "Kanji": "読",
+    "KanjiImage": "08aad_anim.gif",
+    "KanjiLevel": 5,
+    "Reading": [
+      "どく",
+      "とく",
+      "よむ",
+      "とう"
+    ],
+    "Meaning": [
+      "read"
+    ],
+    "WordList": [
+      {
+        "Words": "読者",
+        "WordsReading": [
+          "どくしゃ"
+        ],
+        "WordsMeaning": [
+          "reader"
+        ]
+      },
+      {
+        "Words": "読書",
+        "WordsReading": [
+          "どくしょ"
+        ],
+        "WordsMeaning": [
+          "reading"
+        ]
+      },
+      {
+        "Words": "読本",
+        "WordsReading": [
+          "とくほん"
+        ],
+        "WordsMeaning": [
+          "reader",
+          "book of readings"
+        ]
+      },
+      {
+        "Words": "読み物",
+        "WordsReading": [
+          "よみもの"
+        ],
+        "WordsMeaning": [
+          "reading matter"
+        ]
+      },
+      {
+        "Words": "読み方",
+        "WordsReading": [
+          "よみかた"
+        ],
+        "WordsMeaning": [
+          "reading",
+          "pronunciation of a word"
+        ]
+      },
+      {
+        "Words": "音読",
+        "WordsReading": [
+          "おんどく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "購読",
+        "WordsReading": [
+          "こうどく"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "読点",
+        "WordsReading": [
+          "とうてん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "句読点",
+        "WordsReading": [
+          "くとうてん"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "読む",
+        "WordsReading": [
+          "よむ"
+        ],
+        "WordsMeaning": []
+      },
+      {
+        "Words": "読み",
+        "WordsReading": [
+          "よみ"
+        ],
+        "WordsMeaning": []
+      }
+    ]
+  }
+]

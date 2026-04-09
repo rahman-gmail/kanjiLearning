@@ -1,0 +1,26 @@
+.level-grid {
+    display: grid;
+    grid-auto-flow: column; /* Key property for row layout */
+    grid-auto-columns: minmax(50px, 1fr); /* Fixed width with flex grow */
+    gap: 0.5rem;
+    overflow-x: auto; /* Enables horizontal scrolling */
+    padding: 1rem;
+    scroll-snap-type: x mandatory;
+}
+
+.level-grid > * {
+    scroll-snap-align: start;
+}
+/* Mobile-first responsive adjustments */
+@media (max-width: 640px) {
+    .level-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+}
+
+@media (max-width: 400px) {
+    .level-grid {
+        grid-template-columns: 1fr;
+    }
+}
